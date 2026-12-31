@@ -1,0 +1,28 @@
+\textbf{Fig. 3 $\vert$ Published weights outperform the same architecture
+refitted on our folds, and the label decides whether that gap buys anything.}
+Cohort, splits and null are those of Fig.~2. Only the origin of the weights
+differs between the two arms compared here, since the architecture, the
+folds, the training data available for refitting and the evaluation are all
+held fixed, so the quantity plotted isolates weight provenance. PCM-RF has no
+counterpart in this figure because its published weights were fitted on
+descriptor software that is no longer available. \textbf{a}, Published minus
+refit, for AUROC and average precision under both labels. Filled markers give
+the mean over 25 folds, bars the 95\% confidence interval from the
+Nadeau--Bengio corrected resampled $t$ statistic, and open diamonds the five
+per-seed means. Holm correction runs within this family of four cells, which
+is separate from the families used in Fig.~2. All four cells remain
+significant after correction, the two \textsc{ec50\_off} cells by three
+orders of magnitude. \textbf{b}, The same comparison fold by fold, as published-weight
+AUROC against refit AUROC, with the dashed line marking equality and the
+count giving folds above it. Under \textsc{ec50\_off} the separation is
+complete at 25 of 25 folds; under \textsc{ec50\_on} it is 21 of 25 and the
+cloud straddles the line. \textbf{c}, Each fold traced across the three score
+sources on one axis, with the coloured rule and figure giving the mean over
+folds. The three columns are the same 25 folds throughout and the null is
+recomputed within each fold, so a line joins three scores earned on one
+split. Two features matter. Under \textsc{ec50\_off} the refit sits at the null while the published
+weights sit far above it; under \textsc{ec50\_on} the refit falls below the
+null and the published weights return only to the null level. This figure
+measures the gap and does not attribute it, because the overlap between the
+data behind the published weights and our evaluation pairs cannot be
+established from what the source deposits.

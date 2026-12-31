@@ -1,0 +1,22 @@
+{
+ "ec50_OFF": {
+  "receptor_seen": 0.0,
+  "receptor_seen_max": 0.0,
+  "compound_seen": 0.9984445461375188,
+  "compound_seen_min": 0.9943436707626292,
+  "null": 0.795194298374315,
+  "max_dev_from_stored": 0.0,
+  "degree_zero": 0.5,
+  "degree_mean": 0.692701953504542
+ },
+ "ec50_ON": {
+  "receptor_seen": 0.0,
+  "receptor_seen_max": 0.0,
+  "compound_seen": 0.998461673327261,
+  "compound_seen_min": 0.9924719887955182,
+  "null": 0.8381911791841129,
+  "max_dev_from_stored": 0.0,
+  "degree_zero": 0.5,
+  "degree_mean": 0.6443194629659543
+ }
+}

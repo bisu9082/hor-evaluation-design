@@ -1,0 +1,16 @@
+{
+ "y_off": {
+  "auroc": 0.996048122117672,
+  "auroc_sd": 0.0009835284753509858,
+  "ap": 0.9188270007989608,
+  "positives_sharing_with_negative": 0.3884462151394422,
+  "distinct_inputs": 20709
+ },
+ "y_on": {
+  "auroc": 0.9961890706134393,
+  "auroc_sd": 0.001226726688835219,
+  "ap": 0.9477664074039788,
+  "positives_sharing_with_negative": 0.29553264604810997,
+  "distinct_inputs": 20709
+ }
+}

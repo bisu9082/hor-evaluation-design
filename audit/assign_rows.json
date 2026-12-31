@@ -1,0 +1,14 @@
+{
+ "validation": {
+  "n": 76,
+  "row_exact": 60,
+  "cell_rate": 0.9962493851451057
+ },
+ "tiers": {
+  "1a name-matched row exact": 486,
+  "2 anchored on best-fitting row": 137,
+  "1b other row exact": 76
+ },
+ "changed_residue": 191,
+ "changed_pocket": 52
+}

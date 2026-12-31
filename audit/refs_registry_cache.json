@@ -1,0 +1,834 @@
+{
+ "arxiv:1201.0490": {
+  "container": "arXiv",
+  "family": "",
+  "fetched": "2026-12-31T13:17:02Z",
+  "ok": true,
+  "page": null,
+  "registry": "arxiv",
+  "title": "Scikit-learn: Machine Learning in Python",
+  "volume": null,
+  "year": null
+ },
+ "arxiv:1704.01212": {
+  "container": "arXiv",
+  "family": "",
+  "fetched": "2026-12-31T13:17:34Z",
+  "ok": true,
+  "page": null,
+  "registry": "arxiv",
+  "title": "Neural Message Passing for Quantum Chemistry",
+  "volume": null,
+  "year": null
+ },
+ "arxiv:1910.10685": {
+  "container": "arXiv",
+  "family": "",
+  "fetched": "2026-12-31T13:18:26Z",
+  "ok": true,
+  "page": null,
+  "registry": "arxiv",
+  "title": "Machine Learning for Scent: Learning Generalizable Perceptual Representations of Small Molecules",
+  "volume": null,
+  "year": null
+ },
+ "doi:10.1002/9783527628766": {
+  "container": "Methods and Principles in Medicinal Chemistry",
+  "family": "Todeschini",
+  "fetched": "2026-12-31T13:18:03Z",
+  "ok": true,
+  "page": null,
+  "registry": "crossref",
+  "title": "Molecular Descriptors for Chemoinformatics",
+  "volume": null,
+  "year": 2009,
+  "years": [
+   2009,
+   2010
+  ]
+ },
+ "doi:10.1002/ffj.3249": {
+  "container": "Flavour and Fragrance Journal",
+  "family": "de March",
+  "fetched": "2026-12-31T13:18:27Z",
+  "ok": true,
+  "page": "342-361",
+  "registry": "crossref",
+  "title": "Structure\u2013odour relationships reviewed in the postgenomic era",
+  "volume": "30",
+  "year": 2015,
+  "years": [
+   2015
+  ]
+ },
+ "doi:10.1007/BF01068419": {
+  "container": "Journal of Pharmacokinetics and Biopharmaceutics",
+  "family": "Schuirmann",
+  "fetched": "2026-12-31T13:17:09Z",
+  "ok": true,
+  "page": "657-680",
+  "registry": "crossref",
+  "title": "A comparison of the Two One-Sided Tests Procedure and the Power Approach for assessing the equivalence of average bioavailability",
+  "volume": "15",
+  "year": 1987,
+  "years": [
+   1987
+  ]
+ },
+ "doi:10.1016/0092-8674(91)90418-X": {
+  "container": "Cell",
+  "family": "Buck",
+  "fetched": "2026-12-31T13:17:22Z",
+  "ok": true,
+  "page": "175-187",
+  "registry": "crossref",
+  "title": "A novel multigene family may encode odorant receptors: A molecular basis for odor recognition",
+  "volume": "65",
+  "year": 1991,
+  "years": [
+   1991
+  ]
+ },
+ "doi:10.1016/S0092-8674(00)80581-4": {
+  "container": "Cell",
+  "family": "Malnic",
+  "fetched": "2026-12-31T13:17:27Z",
+  "ok": true,
+  "page": "713-723",
+  "registry": "crossref",
+  "title": "Combinatorial Receptor Codes for Odors",
+  "volume": "96",
+  "year": 1999,
+  "years": [
+   1999
+  ]
+ },
+ "doi:10.1016/S0092-8674(94)90562-2": {
+  "container": "Cell",
+  "family": "Chess",
+  "fetched": "2026-12-31T13:18:13Z",
+  "ok": true,
+  "page": "823-834",
+  "registry": "crossref",
+  "title": "Allelic inactivation regulates olfactory receptor gene expression",
+  "volume": "78",
+  "year": 1994,
+  "years": [
+   1994
+  ]
+ },
+ "doi:10.1016/S0304-4165(00)00187-2": {
+  "container": "Biochimica et Biophysica Acta (BBA) - General Subjects",
+  "family": "Lapinsh",
+  "fetched": "2026-12-31T13:17:50Z",
+  "ok": true,
+  "page": "180-190",
+  "registry": "crossref",
+  "title": "Development of proteo-chemometrics: a novel technology for the analysis of drug-receptor interactions",
+  "volume": "1525",
+  "year": 2001,
+  "years": [
+   2001
+  ]
+ },
+ "doi:10.1016/S1043-9471(05)80049-7": {
+  "container": "Methods in Neurosciences",
+  "family": "Ballesteros",
+  "fetched": "2026-12-31T13:17:10Z",
+  "ok": true,
+  "page": "366-428",
+  "registry": "crossref",
+  "title": "[19] Integrated methods for the construction of three-dimensional models and computational probing of structure-function relations in G protein-coupled receptors",
+  "volume": null,
+  "year": 1995,
+  "years": [
+   1995
+  ]
+ },
+ "doi:10.1016/j.cell.2004.11.021": {
+  "container": "Cell",
+  "family": "Saito",
+  "fetched": "2026-12-31T13:17:33Z",
+  "ok": true,
+  "page": "679-691",
+  "registry": "crossref",
+  "title": "RTP Family Members Induce Functional Expression of Mammalian Odorant Receptors",
+  "volume": "119",
+  "year": 2004,
+  "years": [
+   2004
+  ]
+ },
+ "doi:10.1016/j.cels.2026.101711": {
+  "container": "Cell Systems",
+  "family": "Chithrananda",
+  "fetched": "2026-12-31T13:16:53Z",
+  "ok": true,
+  "page": "101711",
+  "registry": "crossref",
+  "title": "Mapping the combinatorial coding between olfactory receptors and perception with deep learning",
+  "volume": "17",
+  "year": 2026,
+  "years": [
+   2026
+  ]
+ },
+ "doi:10.1016/j.isci.2020.101361": {
+  "container": "iScience",
+  "family": "Kowalewski",
+  "fetched": "2026-12-31T13:18:25Z",
+  "ok": true,
+  "page": "101361",
+  "registry": "crossref",
+  "title": "Predicting Human Olfactory Perception from Activities of Odorant Receptors",
+  "volume": "23",
+  "year": 2020,
+  "years": [
+   2020
+  ]
+ },
+ "doi:10.1016/j.jbc.2021.100956": {
+  "container": "Journal of Biological Chemistry",
+  "family": "Gupta",
+  "fetched": "2026-12-31T13:17:48Z",
+  "ok": true,
+  "page": "100956",
+  "registry": "crossref",
+  "title": "OdoriFy: A conglomerate of artificial intelligence\u2013driven prediction engines for olfactory decoding",
+  "volume": "297",
+  "year": 2021,
+  "years": [
+   2021
+  ]
+ },
+ "doi:10.1016/j.patter.2023.100804": {
+  "container": "Patterns",
+  "family": "Kapoor",
+  "fetched": "2026-12-31T13:17:36Z",
+  "ok": true,
+  "page": "100804",
+  "registry": "crossref",
+  "title": "Leakage and the reproducibility crisis in machine-learning-based science",
+  "volume": "4",
+  "year": 2023,
+  "years": [
+   2023
+  ]
+ },
+ "doi:10.1021/acs.jcim.6c02473": {
+  "container": "Journal of Chemical Information\nand Modeling",
+  "family": "Kim",
+  "fetched": "2026-12-31T13:17:46Z",
+  "ok": true,
+  "page": "13570-13585",
+  "registry": "crossref",
+  "title": "Benchmarking TAS2R\nSubtype-Selectivity Prediction\nunder Scaffold-Aware Evaluation: A Controlled Analysis of Receptor\nRepresentations",
+  "volume": "66",
+  "year": 2026,
+  "years": [
+   2026
+  ]
+ },
+ "doi:10.1021/acs.jcim.7b00403": {
+  "container": "Journal of Chemical Information and Modeling",
+  "family": "Wallach",
+  "fetched": "2026-12-31T13:17:40Z",
+  "ok": true,
+  "page": "916-932",
+  "registry": "crossref",
+  "title": "Most Ligand-Based Classification Benchmarks Reward Memorization Rather than Generalization",
+  "volume": "58",
+  "year": 2018,
+  "years": [
+   2018
+  ]
+ },
+ "doi:10.1021/acs.jcim.8b00712": {
+  "container": "Journal of Chemical Information and Modeling",
+  "family": "Sieg",
+  "fetched": "2026-12-31T13:17:41Z",
+  "ok": true,
+  "page": "947-961",
+  "registry": "crossref",
+  "title": "In Need of Bias Control: Evaluating Chemical Data for Machine Learning in Structure-Based Virtual Screening",
+  "volume": "59",
+  "year": 2019,
+  "years": [
+   2019
+  ]
+ },
+ "doi:10.1021/acs.jmedchem.2c00487": {
+  "container": "Journal of Medicinal Chemistry",
+  "family": "Volkov",
+  "fetched": "2026-12-31T13:18:28Z",
+  "ok": true,
+  "page": "7946-7958",
+  "registry": "crossref",
+  "title": "On the Frustration to Predict Binding Affinities from Protein\u2013Ligand Structures with Deep Neural Networks",
+  "volume": "65",
+  "year": 2022,
+  "years": [
+   2022
+  ]
+ },
+ "doi:10.1021/acscentsci.1c01495": {
+  "container": "ACS Central Science",
+  "family": "Cong",
+  "fetched": "2026-12-31T13:16:54Z",
+  "ok": true,
+  "page": "379-387",
+  "registry": "crossref",
+  "title": "Large-Scale G Protein-Coupled Olfactory Receptor\u2013Ligand\nPairing",
+  "volume": "8",
+  "year": 2022,
+  "years": [
+   2022
+  ]
+ },
+ "doi:10.1021/acschembio.8b00881": {
+  "container": "ACS Chemical Biology",
+  "family": "Chuang",
+  "fetched": "2026-12-31T13:17:42Z",
+  "ok": true,
+  "page": "2819-2821",
+  "registry": "crossref",
+  "title": "Adversarial Controls for Scientific Machine Learning",
+  "volume": "13",
+  "year": 2018,
+  "years": [
+   2018
+  ]
+ },
+ "doi:10.1021/ci034160g": {
+  "container": "Journal of Chemical Information and Computer Sciences",
+  "family": "Svetnik",
+  "fetched": "2026-12-31T13:17:59Z",
+  "ok": true,
+  "page": "1947-1958",
+  "registry": "crossref",
+  "title": "Random Forest:\u2009 A Classification and Regression Tool for Compound Classification and QSAR Modeling",
+  "volume": "43",
+  "year": 2003,
+  "years": [
+   2003
+  ]
+ },
+ "doi:10.1021/cr050049t": {
+  "container": "Chemical Reviews",
+  "family": "Bentley",
+  "fetched": "2026-12-31T13:18:00Z",
+  "ok": true,
+  "page": "4099-4112",
+  "registry": "crossref",
+  "title": "The Nose as a Stereochemist. Enantiomers and Odor",
+  "volume": "106",
+  "year": 2006,
+  "years": [
+   2006
+  ]
+ },
+ "doi:10.1021/jf60176a035": {
+  "container": "Journal of Agricultural and Food Chemistry",
+  "family": "Leitereg",
+  "fetched": "2026-12-31T13:18:02Z",
+  "ok": true,
+  "page": "785-787",
+  "registry": "crossref",
+  "title": "Chemical and sensory data supporting the difference between the odors of the enantiomeric carvones",
+  "volume": "19",
+  "year": 1971,
+  "years": [
+   1971,
+   2002
+  ]
+ },
+ "doi:10.1021/jm9700575": {
+  "container": "Journal of Medicinal Chemistry",
+  "family": "Sandberg",
+  "fetched": "2026-12-31T13:17:57Z",
+  "ok": true,
+  "page": "2481-2491",
+  "registry": "crossref",
+  "title": "New Chemical Descriptors Relevant for the Design of Biologically Active Peptides. A Multivariate Characterization of 87 Amino Acids",
+  "volume": "41",
+  "year": 1998,
+  "years": [
+   1998
+  ]
+ },
+ "doi:10.1023/A:1010933404324": {
+  "container": "Machine Learning",
+  "family": "Breiman",
+  "fetched": "2026-12-31T13:17:00Z",
+  "ok": true,
+  "page": "5-32",
+  "registry": "crossref",
+  "title": "Random Forests",
+  "volume": "45",
+  "year": 2001,
+  "years": [
+   2001
+  ]
+ },
+ "doi:10.1023/A:1024068626366": {
+  "container": "Machine Learning",
+  "family": "Nadeau",
+  "fetched": "2026-12-31T13:16:55Z",
+  "ok": true,
+  "page": "239-281",
+  "registry": "crossref",
+  "title": "Inference for the Generalization Error",
+  "volume": "52",
+  "year": 2003,
+  "years": [
+   2003
+  ]
+ },
+ "doi:10.1038/nn.3598": {
+  "container": "Nature Neuroscience",
+  "family": "Mainland",
+  "fetched": "2026-12-31T13:18:19Z",
+  "ok": true,
+  "page": "114-120",
+  "registry": "crossref",
+  "title": "The missense of smell: functional variability in the human odorant receptor repertoire",
+  "volume": "17",
+  "year": 2013,
+  "years": [
+   2013,
+   2014
+  ]
+ },
+ "doi:10.1038/s41467-026-72903-w": {
+  "container": "Nature Communications",
+  "family": "Bernett",
+  "fetched": "2026-12-31T13:16:45Z",
+  "ok": true,
+  "page": null,
+  "registry": "crossref",
+  "title": "Critical evaluation of drug response prediction models with DrEval",
+  "volume": "17",
+  "year": 2026,
+  "years": [
+   2026
+  ]
+ },
+ "doi:10.1038/s41538-026-00906-4": {
+  "container": "npj Science of Food",
+  "family": "Burns",
+  "fetched": "2026-12-31T13:16:49Z",
+  "ok": true,
+  "page": null,
+  "registry": "crossref",
+  "title": "Matters arising: a chemical language model for molecular taste prediction",
+  "volume": "10",
+  "year": 2026,
+  "years": [
+   2026
+  ]
+ },
+ "doi:10.1038/s41538-026-01233-4": {
+  "container": "npj Science of Food",
+  "family": "Zimmermann",
+  "fetched": "2026-12-31T13:16:50Z",
+  "ok": true,
+  "page": null,
+  "registry": "crossref",
+  "title": "Reply to Matters Arising: a chemical language model for molecular taste prediction",
+  "volume": "10",
+  "year": 2026,
+  "years": [
+   2026
+  ]
+ },
+ "doi:10.1038/s41576-021-00434-9": {
+  "container": "Nature Reviews Genetics",
+  "family": "Whalen",
+  "fetched": "2026-12-31T13:17:39Z",
+  "ok": true,
+  "page": "169-181",
+  "registry": "crossref",
+  "title": "Navigating the pitfalls of applying machine learning in genomics",
+  "volume": "23",
+  "year": 2021,
+  "years": [
+   2021,
+   2022
+  ]
+ },
+ "doi:10.1038/s41586-023-05798-y": {
+  "container": "Nature",
+  "family": "Billesb\u00f8lle",
+  "fetched": "2026-12-31T13:18:20Z",
+  "ok": true,
+  "page": "742-749",
+  "registry": "crossref",
+  "title": "Structural basis of odorant recognition by a human odorant receptor",
+  "volume": "615",
+  "year": 2023,
+  "years": [
+   2023
+  ]
+ },
+ "doi:10.1038/s41592-021-01205-4": {
+  "container": "Nature Methods",
+  "family": "Walsh",
+  "fetched": "2026-12-31T13:17:38Z",
+  "ok": true,
+  "page": "1122-1127",
+  "registry": "crossref",
+  "title": "DOME: recommendations for supervised machine learning validation in biology",
+  "volume": "18",
+  "year": 2021,
+  "years": [
+   2021
+  ]
+ },
+ "doi:10.1038/s41592-021-01256-7": {
+  "container": "Nature Methods",
+  "family": "Heil",
+  "fetched": "2026-12-31T13:17:44Z",
+  "ok": true,
+  "page": "1132-1135",
+  "registry": "crossref",
+  "title": "Reproducibility standards for machine learning in the life sciences",
+  "volume": "18",
+  "year": 2021,
+  "years": [
+   2021
+  ]
+ },
+ "doi:10.1039/C0MD00165A": {
+  "container": "MedChemComm",
+  "family": "van Westen",
+  "fetched": "2026-12-31T13:17:55Z",
+  "ok": true,
+  "page": "16-30",
+  "registry": "crossref",
+  "title": "Proteochemometric modeling as a tool to design selective compounds and for extrapolating to novel targets",
+  "volume": "2",
+  "year": 2011,
+  "years": [
+   2011
+  ]
+ },
+ "doi:10.1085/jgp.201311151": {
+  "container": "Journal of General Physiology",
+  "family": "Peterlin",
+  "fetched": "2026-12-31T13:17:32Z",
+  "ok": true,
+  "page": "527-542",
+  "registry": "crossref",
+  "title": "The state of the art of odorant receptor deorphanization: A report from the orphanage",
+  "volume": "143",
+  "year": 2014,
+  "years": [
+   2014
+  ]
+ },
+ "doi:10.1093/bioinformatics/btn409": {
+  "container": "Bioinformatics",
+  "family": "Jacob",
+  "fetched": "2026-12-31T13:17:58Z",
+  "ok": true,
+  "page": "2149-2156",
+  "registry": "crossref",
+  "title": "Protein-ligand interaction prediction: an improved chemogenomics approach",
+  "volume": "24",
+  "year": 2008,
+  "years": [
+   2008
+  ]
+ },
+ "doi:10.1093/chemse/bjae037": {
+  "container": "Chemical Senses",
+  "family": "Lalis",
+  "fetched": "2026-12-31T13:16:59Z",
+  "ok": true,
+  "page": null,
+  "registry": "crossref",
+  "title": "A status report on human odorant receptors and their allocated agonists",
+  "volume": "49",
+  "year": 2024,
+  "years": [
+   2024
+  ]
+ },
+ "doi:10.1093/nar/gkab763": {
+  "container": "Nucleic Acids Research",
+  "family": "Sharma",
+  "fetched": "2026-12-31T13:18:12Z",
+  "ok": true,
+  "page": "D678-D686",
+  "registry": "crossref",
+  "title": "OlfactionBase: a repository to explore odors, odorants, olfactory receptors\u00a0and odorant\u2013receptor interactions",
+  "volume": "50",
+  "year": 2021,
+  "years": [
+   2021,
+   2022
+  ]
+ },
+ "doi:10.1093/nar/gkad886": {
+  "container": "Nucleic Acids Research",
+  "family": "Lalis",
+  "fetched": "2026-12-31T13:16:52Z",
+  "ok": true,
+  "page": "D1370-D1379",
+  "registry": "crossref",
+  "title": "M2OR: a database of olfactory receptor\u2013odorant pairs for understanding the molecular mechanisms of olfaction",
+  "volume": "52",
+  "year": 2023,
+  "years": [
+   2023,
+   2024
+  ]
+ },
+ "doi:10.1101/gr.171001": {
+  "container": "Genome Research",
+  "family": "Glusman",
+  "fetched": "2026-12-31T13:17:28Z",
+  "ok": true,
+  "page": "685-702",
+  "registry": "crossref",
+  "title": "The Complete Human Olfactory Subgenome",
+  "volume": "11",
+  "year": 2001,
+  "years": [
+   2001
+  ]
+ },
+ "doi:10.1109/TPAMI.2021.3095381": {
+  "container": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "family": "Elnaggar",
+  "fetched": "2026-12-28T00:44:41Z",
+  "ok": true,
+  "page": "7112-7127",
+  "registry": "crossref",
+  "title": "ProtTrans: Toward Understanding the Language of Life Through Self-Supervised Learning",
+  "volume": "44",
+  "year": 2022,
+  "years": [
+   2022
+  ]
+ },
+ "doi:10.1111/ecog.02881": {
+  "container": "Ecography",
+  "family": "Roberts",
+  "fetched": "2026-12-31T13:17:37Z",
+  "ok": true,
+  "page": "913-929",
+  "registry": "crossref",
+  "title": "Cross\u2010validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure",
+  "volume": "40",
+  "year": 2017,
+  "years": [
+   2017
+  ]
+ },
+ "doi:10.1126/science.185.4154.862": {
+  "container": "Science",
+  "family": "Grantham",
+  "fetched": "2026-12-31T13:17:04Z",
+  "ok": true,
+  "page": "862-864",
+  "registry": "crossref",
+  "title": "Amino Acid Difference Formula to Help Explain Protein Evolution",
+  "volume": "185",
+  "year": 1974,
+  "years": [
+   1974
+  ]
+ },
+ "doi:10.1126/science.aal2014": {
+  "container": "Science",
+  "family": "Keller",
+  "fetched": "2026-12-31T13:18:23Z",
+  "ok": true,
+  "page": "820-826",
+  "registry": "crossref",
+  "title": "Predicting human olfactory perception from chemical features of odor molecules",
+  "volume": "355",
+  "year": 2017,
+  "years": [
+   2017
+  ]
+ },
+ "doi:10.1126/science.ade2574": {
+  "container": "Science",
+  "family": "Lin",
+  "fetched": "2026-12-31T13:17:49Z",
+  "ok": true,
+  "page": "1123-1130",
+  "registry": "crossref",
+  "title": "Evolutionary-scale prediction of atomic-level protein structure with a language model",
+  "volume": "379",
+  "year": 2023,
+  "years": [
+   2023
+  ]
+ },
+ "doi:10.1126/science.ade4401": {
+  "container": "Science",
+  "family": "Lee",
+  "fetched": "2026-12-31T13:18:22Z",
+  "ok": true,
+  "page": "999-1006",
+  "registry": "crossref",
+  "title": "A principal odor map unifies diverse tasks in olfactory perception",
+  "volume": "381",
+  "year": 2023,
+  "years": [
+   2023
+  ]
+ },
+ "doi:10.1126/scisignal.2000016": {
+  "container": "Science Signaling",
+  "family": "Saito",
+  "fetched": "2026-12-31T13:18:21Z",
+  "ok": true,
+  "page": null,
+  "registry": "crossref",
+  "title": "Odor Coding by a Mammalian Receptor Repertoire",
+  "volume": "2",
+  "year": 2009,
+  "years": [
+   2009
+  ]
+ },
+ "doi:10.1145/3287560.3287596": {
+  "container": "Proceedings of the Conference on Fairness, Accountability, and Transparency",
+  "family": "Mitchell",
+  "fetched": "2026-12-31T13:18:08Z",
+  "ok": true,
+  "page": "220-229",
+  "registry": "crossref",
+  "title": "Model Cards for Model Reporting",
+  "volume": null,
+  "year": 2019,
+  "years": [
+   2019
+  ]
+ },
+ "doi:10.1145/3298689.3347058": {
+  "container": "Proceedings of the 13th ACM Conference on Recommender Systems",
+  "family": "Ferrari Dacrema",
+  "fetched": "2026-12-31T13:18:30Z",
+  "ok": true,
+  "page": "101-109",
+  "registry": "crossref",
+  "title": "Are we really making much progress? A worrying analysis of recent neural recommendation approaches",
+  "volume": null,
+  "year": 2019,
+  "years": [
+   2019
+  ]
+ },
+ "doi:10.1186/1758-2946-5-41": {
+  "container": "Journal of Cheminformatics",
+  "family": "van Westen",
+  "fetched": "2026-12-31T13:17:56Z",
+  "ok": true,
+  "page": null,
+  "registry": "crossref",
+  "title": "Benchmarking of protein descriptor sets in proteochemometric modeling (part 1): comparative study of 13 amino acid descriptor sets",
+  "volume": "5",
+  "year": 2013,
+  "years": [
+   2013
+  ]
+ },
+ "doi:10.1186/s12864-016-2960-3": {
+  "container": "BMC Genomics",
+  "family": "Olender",
+  "fetched": "2026-12-31T13:18:15Z",
+  "ok": true,
+  "page": null,
+  "registry": "crossref",
+  "title": "The human olfactory transcriptome",
+  "volume": "17",
+  "year": 2016,
+  "years": [
+   2016
+  ]
+ },
+ "doi:10.1186/s13321-020-00479-8": {
+  "container": "Journal of Cheminformatics",
+  "family": "Jiang",
+  "fetched": "2026-12-31T13:18:29Z",
+  "ok": true,
+  "page": null,
+  "registry": "crossref",
+  "title": "Could graph neural networks learn better molecular representation for drug discovery? A comparison study of descriptor-based and graph-based models",
+  "volume": "13",
+  "year": 2021,
+  "years": [
+   2021
+  ]
+ },
+ "doi:10.1371/journal.pone.0061007": {
+  "container": "PLoS ONE",
+  "family": "Kalliokoski",
+  "fetched": "2026-12-31T13:17:45Z",
+  "ok": true,
+  "page": "e61007",
+  "registry": "crossref",
+  "title": "Comparability of Mixed IC50 Data \u2013 A Statistical Analysis",
+  "volume": "8",
+  "year": 2013,
+  "years": [
+   2013
+  ]
+ },
+ "doi:10.1371/journal.pone.0118432": {
+  "container": "PLOS ONE",
+  "family": "Saito",
+  "fetched": "2026-12-31T13:17:20Z",
+  "ok": true,
+  "page": "e0118432",
+  "registry": "crossref",
+  "title": "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets",
+  "volume": "10",
+  "year": 2015,
+  "years": [
+   2015
+  ]
+ },
+ "doi:10.3390/molecules17054791": {
+  "container": "Molecules",
+  "family": "Sahigara",
+  "fetched": "2026-12-31T13:18:07Z",
+  "ok": true,
+  "page": "4791-4810",
+  "registry": "crossref",
+  "title": "Comparison of Different Approaches to Define the Applicability Domain of QSAR Models",
+  "volume": "17",
+  "year": 2012,
+  "years": [
+   2012
+  ]
+ },
+ "doi:10.5281/zenodo.591637": {
+  "container": "Zenodo",
+  "family": "Greg Landrum",
+  "fetched": "2026-12-31T13:17:03Z",
+  "ok": true,
+  "page": null,
+  "registry": "datacite",
+  "title": "rdkit/rdkit: 2026_09_3 (Q3 2026) Release",
+  "volume": null,
+  "year": 2026
+ },
+ "jstor:4615733": {
+  "fetched": "2026-12-31T13:17:21Z",
+  "ok": true,
+  "registry": "jstor",
+  "resolved": true
+ },
+ "openreview:q9VherQJd8_": {
+  "fetched": "2026-12-31T13:17:47Z",
+  "ok": true,
+  "registry": "openreview",
+  "resolved": true
+ }
+}

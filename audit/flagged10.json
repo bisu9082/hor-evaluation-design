@@ -1,0 +1,11 @@
+{
+ "flagged_receptors": 10,
+ "pairs": 480,
+ "positives_off": 23,
+ "positives_on": 23,
+ "truncated_receptors": 5,
+ "truncated_len_min": 251,
+ "truncated_len_max": 292,
+ "seq_len_min": 251,
+ "seq_len_max": 322
+}

@@ -1,0 +1,1 @@
+{"changed_residue": 191, "changed_pocket": 51, "flagged": 10, "G": 0.3, "validation": {"G": 0.3, "n": 233, "unmutated_not_recovered": 10, "exact_rate": 0.871244635193133, "cell_rate": 0.9993983394167903, "by_kind": {"del": [49, 55], "sub": [116, 135], "ins": [38, 43]}}}

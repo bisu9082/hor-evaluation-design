@@ -1,0 +1,12 @@
+{
+ "undetected_ceiling": 0,
+ "positions_when_recorded": 109,
+ "recorded": "2026-12-29",
+ "note": "Lower is better. Raise this only with a written reason; never to make a failing run pass. Every numeric position of the SI is now held. The ceiling was 35 while a value a section wrote more than once could be altered at one of its places; ordered-list checks, the occurrence record and checks for the encoding sizes closed those. A rise above zero means a check was lost or the prose moved a value out of its section, not that the prose grew.",
+ "history": {
+  "before note scoping": 51,
+  "after note scoping": 41,
+  "after scoping every check": 35,
+  "after list and occurrence checks": 0
+ }
+}

@@ -1,0 +1,29 @@
+\textbf{Fig. 2 $\vert$ Neither model separates receptor--odorant pairs better
+than a marginal null, and the label decides what is seen.}
+All panels use the same 27,231 pairs, the same receptor-grouped splits (five
+folds $\times$ five seeds, 25 folds per cell) and the same null, which under
+these splits reduces to the compound positive rate and therefore uses no
+receptor information (Methods). \textbf{a}, Difference in AUROC between each
+model and that null. Filled markers give the mean over 25 folds, horizontal
+bars the 95\% confidence interval from the Nadeau--Bengio corrected resampled
+$t$ statistic, and open diamonds the five per-seed means. Model identity is
+carried by both colour and marker shape. The nested shaded bands mark the
+equivalence margins the protocol lists, $\pm 0.02$ as primary and $\pm 0.05$
+as widest. TOST $P$ is reported at both for all six cells, without
+multiplicity adjustment and set in bold below 0.05. No cell is equivalent to
+the null at the primary margin. At the widest, two are: MolOR refit on
+\textsc{ec50\_off} and PCM-RF refit on \textsc{ec50\_on}.
+\textbf{b}, The same comparison for average precision, with the count of
+folds exceeding the null in place of the TOST column, since no equivalence
+margin was fixed for that metric. Holm correction runs within each arm's
+layer-two family of four cells, those being the two metrics crossed with the
+two labels, so the published-weight rows carry a dash. One cell survives it:
+MolOR refit on \textsc{ec50\_on} loses $0.163$ in average precision
+($q = 0.033$) with no fold of 25 above the null. PCM-RF under its
+published weights is absent from both panels because its authors released
+no fitted model (Methods).
+\textbf{c}, Fold-level view of the AUROC comparison in \textbf{a}. Each point
+is one of the 25 folds, plotted as model AUROC against null AUROC, with the
+dashed line marking equality and the count giving the folds above it. Axis
+ranges are shared within a label because the null is identical across the
+three models there.

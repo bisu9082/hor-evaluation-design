@@ -1,0 +1,31 @@
+poc60 refit: plan fixed before the run (2026-12-25, 21:3x KST)
+
+WHY
+The PCM-RF arm reported in the manuscript uses the 27-position residue subset. The authors' released
+predictions use their 60-position subset (poc60), which they select in their notebook. S18 discloses
+this. This run tests whether the PCM-RF verdict holds on the subset the authors actually chose.
+
+MEASURED COST (not estimated)
+One 1001-tree forest on the poc60 design (27,231 pairs x 295 features) takes 8.1 min on this VM
+(2 cores; 100 trees timed at 48.8 s, scaled). The authors' protocol tunes mtry by inner 5-fold CV
+over a 5-point grid, which is 25 extra fits per outer fold: about 171 min per fold, about 142 h for
+50 folds. The user's desktop VM has 4 cores, so about 71 h there. Neither is feasible in this session.
+
+WHAT IS RUN INSTEAD, FIXED BEFORE SEEING ANY RESULT
+Everything matches the main PCM-RF run except the mtry search, which is dropped. mtry is fixed at
+221, the midpoint of the authors' own grid for this design (seq(p/2, p-1, length.out=5) on
+p = 295 gives 148, 184, 221, 257, 294). Trees 1001, centre and scale on the training fold only,
+random_state 0, the same 50 receptor-grouped folds under scikit-learn 1.5.2, the same marginal null.
+Expected cost about 7 h, run in chunks.
+
+WHAT WILL BE REPORTED, WHATEVER THE NUMBERS SHOW
+Per-label dAUROC and dAP against the null with the protocol variance form, Holm over the same family
+of four, TOST at 0.01/0.02/0.05, and the per-fold difference from the poc27 main run. The deviation
+(no inner mtry search; mtry fixed at the grid midpoint) is stated wherever the result is reported.
+If the verdict differs from the poc27 run, that is reported as the finding; if it does not, S18 is
+updated to say the verdict is unchanged on the authors' chosen subset. No other summary will be
+chosen after seeing the numbers.
+
+NOT CLAIMED
+This is not a reproduction of the authors' published model: their mtry would have been tuned. It
+tests whether the null-level verdict survives the subset choice, not whether their tuned model does.

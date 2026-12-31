@@ -1,0 +1,42 @@
+{
+ "_not_a_record": true,
+ "records_searched": 63,
+ "bold_values": 92,
+ "without_record": [
+  {
+   "value": "36{,}319",
+   "files": [
+    "methods.tex"
+   ],
+   "context": "lignment and its odorant is in the authors' table of 244 odorants. Of \\textbf{36{,}319} pairs meeting the f"
+  },
+  {
+   "value": "21,785",
+   "files": [
+    "methods.tex"
+   ],
+   "context": "lit across the training and test sides. Training parts hold a mean of \\textbf{21,785} pairs per fold. The"
+  },
+  {
+   "value": "19,606",
+   "files": [
+    "methods.tex"
+   ],
+   "context": " per cent group-wise holdout of each training fold, leaving a mean of \\textbf{19,606} pairs for fitting; "
+  },
+  {
+   "value": "9{,}456",
+   "files": [
+    "methods.tex"
+   ],
+   "context": "' training pairs: such a forest would not be the published model, and \\textbf{9{,}456} of the cohort's pai"
+  },
+  {
+   "value": "272,310",
+   "files": [
+    "methods.tex"
+   ],
+   "context": "ach. The feature recipe, the per-fold scores for all 50 folds and all \\textbf{272,310} scored pairs, the a"
+  }
+ ]
+}

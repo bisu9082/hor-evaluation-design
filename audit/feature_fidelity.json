@@ -1,0 +1,32 @@
+{
+ "n": 699,
+ "rows_used": 370,
+ "deficit0": 486,
+ "deficit_dist": {
+  "0": 486,
+  "1": 118,
+  "2": 41,
+  "3": 22,
+  "4": 12,
+  "5": 5,
+  "6": 4,
+  "8": 1,
+  "10": 1,
+  "11": 1,
+  "13": 1,
+  "15": 1,
+  "17": 1,
+  "21": 1,
+  "31": 1,
+  "38": 1,
+  "95": 1,
+  "101": 1
+ },
+ "shared_rows_seqs": 551,
+ "shared_deficit0": 341,
+ "single_deficit0": 145,
+ "single": 148,
+ "shared_rows": 222,
+ "shared_rows_all_faithful": 75,
+ "shared_rows_with_unfaithful_member": 147
+}

@@ -1,0 +1,41 @@
+{
+ "pairs_total": 243951,
+ "near_pairs": 371,
+ "equal_length": 336,
+ "with_indel": 35,
+ "receptors": 413,
+ "by_distance": {
+  "1": 155,
+  "2": 100,
+  "3": 69,
+  "4": 31,
+  "5": 16
+ },
+ "identical_pocket65": 371,
+ "identical_residue398": 361,
+ "pairs_separated": 0.3222641509433962,
+ "ec50_OFF": {
+  "test_receptors_with_variant_in_train": [
+   0.5024620190641146,
+   0.4295774647887324,
+   0.5912408759124088
+  ],
+  "test_rows_with_variant_in_train": [
+   0.41679940019284134,
+   0.3382804503582395,
+   0.5016676476358642
+  ]
+ },
+ "ec50_ON": {
+  "test_receptors_with_variant_in_train": [
+   0.5201798149281218,
+   0.45774647887323944,
+   0.5648854961832062
+  ],
+  "test_rows_with_variant_in_train": [
+   0.43121086308450446,
+   0.37340651558073656,
+   0.4999101527403414
+  ]
+ }
+}

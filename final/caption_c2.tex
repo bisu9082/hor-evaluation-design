@@ -1,0 +1,41 @@
+\textbf{Fig.~C2 $\vert$ Under one evaluation design, only the arm whose
+published weights were fitted on the evaluation database exceeds a
+marginal null.}
+\textbf{a}, Difference in AUROC between each model and a marginal null
+scored on the identical receptor-grouped folds, for two activity
+labels. Colour marks the provenance of the weights (blue, the authors'
+published weights; dark grey, weights refitted here; light grey, the
+proteochemometric random forest refitted here) and shape marks model
+identity (circle, MolOR; square, MolOR refitted; triangle, PCM-RF), so
+the panel is readable without colour. Filled markers give the mean over
+25 folds, horizontal bars the 95\% confidence interval from the
+Nadeau--Bengio corrected resampled $t$ statistic ($J = 25$,
+$\rho = 0.25$, fixed in protocol v1.1 before any transfer run), and open
+diamonds the five per-seed means. The shaded band is the equivalence
+margin of $\pm 0.05$ AUROC, also fixed in advance. Each of the six cells
+answers a separate question, so $P$ is two-sided and unadjusted; TOST
+$P$ is the two one-sided tests against that margin, is likewise
+unadjusted, and is reported for all six cells so that the test is not
+seen to be applied selectively. Values below 0.05 are set in bold and
+identify the cells shown to be equivalent to the null rather than merely
+not separable from it. The strip at right marks each of the 25 folds,
+filled where the model scored above the null. The PCM-RF cell for the
+authors' published weights is absent because those weights are not
+released in a form that can score this cohort.
+\textbf{b}, The same MolOR architecture evaluated with its published
+weights and with weights refitted on our training folds, holding folds
+and null fixed. These four comparisons form one family, so $q$ is
+Holm-adjusted within the panel.
+\textbf{c}, The fraction of test pairs that have a training pair with an
+identical model input, measured separately in each representation a
+model consumes and under the split that groups the corresponding axis.
+Markers give the mean over 25 folds and bars the fold range. The
+receptor axis is shown for three representations and the compound axis,
+below the dashed rule, for one. The pocket encoding and the authors'
+full residue table behave almost alike, so the degeneracy does not
+follow from restricting the table to 27 positions.
+All numbers were recomputed from the deposited result tables by a
+verification script independent of the plotting script. A large language
+model assistant was used for code authoring, statistical scripting and
+figure construction; the authors take full responsibility for the
+content.

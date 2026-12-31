@@ -1,0 +1,30 @@
+\textbf{Supplementary Fig.~1 $|$ Receptor-to-row matching accounts for part of the
+repetition in the representation, and neither it nor the choice of
+residue subset changes the PCM-RF result.}
+The receptor features are read from the authors' alignment; in the main
+analysis each cohort sequence takes the row carrying its gene name. That row
+fits the receptor's own sequence exactly for 486 of the 699 receptors; for 76
+a different row fits exactly; for 137 no row does.
+\textbf{a}, Fraction of test rows whose pocket vector also occurs in the
+training part of the same fold, at three levels of matching: by name, as in
+Fig.~4; with the 76 moved to their exact rows;
+and with the 137 also read from their own sequence, anchored on
+the best-fitting row, a step that carries a measured error while the second
+level carries none (Supplementary Note~2).
+\textbf{b}, The same for the full residue table. Under the strictest
+correction the pocket encoding retains a twin rate of 0.527 against 0.608 by
+name, while the residue table falls from 0.583 to 0.296.
+\textbf{c}, PCM-RF refitted with the 76 receptors on their exact rows, on the
+same folds and with each fold's originally selected \texttt{mtry}, against the
+main run. One point per fold; the dashed line is equality. Sixteen receptors
+and 818 of 27,231 pairs change their pocket vector, and no cell changes its
+verdict (Supplementary Note~2). \textbf{d}, PCM-RF refitted on the 60-position residue subset
+the authors selected, on the same folds and with their inner search over
+\texttt{mtry}, against the main run on the 27-position subset; axes match
+\textbf{c}. Seven of the 60 positions are absent from the released table, so
+the subset enters as 53 positions and 120 columns, and no cell changes its
+verdict (Supplementary Note~1). The wider scatter than in \textbf{c} is
+one-sided under \textsc{ec50\_on}, where the 60-position fit sits lower in 21
+of 25 folds. Both refits were fixed as
+sensitivity analyses before they were run. All four panels
+were made after the main analyses.

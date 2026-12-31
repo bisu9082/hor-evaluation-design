@@ -1,0 +1,40 @@
+% Caption for the C-2 benchmark figure (natfig_c2.pdf)
+% v1, 23 December 2026
+
+\textbf{Fig.~X\,|\,Only weights fitted on data that contains the evaluation pairs
+beat the featureless null.}
+All panels use one receptor-grouped partition of 27{,}231 receptor--odorant pairs
+covering 699 receptors and 216 compounds (5 folds $\times$ 5 seeds, 25 folds), and
+one annotation-only null whose fold-level scores are identical across every model
+compared here (maximum absolute difference 0). Intervals are Nadeau--Bengio
+corrected 95\% confidence intervals for resampled cross-validation
+($J=25$, $\rho=0.25$).
+\textbf{a}, Difference in AUROC between each model and the null, under the two
+label conventions. Colour marks where the weights were fitted (blue, the authors'
+released checkpoint; dark grey, refitted on each training fold here) and carries
+no statistical meaning; marker shape identifies the model in greyscale. Point,
+mean over 25 folds; whiskers, corrected 95\% CI; small open diamonds, the five
+seed means. The strip at the right gives the sign of the difference in each of the
+25 folds, filled where the model is above the null. Multiplicity is controlled
+within a family of related tests and not across families: the six model--null
+comparisons in \textbf{a} ask six separate questions and carry unadjusted
+two-sided $P$; the four contrasts in \textbf{b} form one family and carry
+Holm-adjusted $q$.
+\textbf{b}, The same architecture evaluated with weights of different provenance:
+the released checkpoint minus weights refitted on each training fold.
+\textbf{c}, Fraction of test pairs whose receptor has an input-identical
+counterpart in the same fold's training set, for the two receptor
+representations. Point, mean over the same 25 folds; line, range. The pocket
+representation maps 711 receptors onto 355 distinct inputs, so grouping by
+receptor does not make the input unseen; the full-sequence representation keeps
+all 711 distinct. This establishes an input-disjoint hold-out rather than a
+strictly independent one: it does not show that held-out sequences are dissimilar
+to training sequences.
+
+% ---------------------------------------------------------------
+% Generative-AI disclosure, for Methods or Acknowledgements
+% ---------------------------------------------------------------
+The panel layout and visual encoding of Fig.~X were drafted with the assistance of
+a general-purpose language model (ChatGPT, OpenAI). All values shown were computed
+by the authors from the source data, and the figure was implemented, rendered and
+checked by the authors.

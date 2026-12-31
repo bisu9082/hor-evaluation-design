@@ -1,0 +1,29 @@
+\textbf{Fig. 4 $\vert$ Holding a receptor out of training does not hold its
+input out, because the representations do not tell receptors apart.}
+Four representations are examined: the 65-column pocket encoding of the
+PCM-RF arm evaluated here, the 120-column encoding of the 60-position subset
+its authors selected, the 398-column residue table both come from, and the
+175-column compound descriptor block. Receptors are assessed under the receptor-grouped
+splits of Figs.~2 and 3, compounds under compound-grouped splits. Counts are over the 699 receptors and 216 compounds
+in the cohort, not the 711 and 217 rows of the feature table. No
+label is used except to form the folds.
+\textbf{a}, Fraction of test rows whose entity vector also occurs in the
+training part of the same fold, one point per fold, a filled marker at
+the mean of 25. Under the pocket encoding 0.608 of test rows under
+\textsc{ec50\_off} and 0.621 under \textsc{ec50\_on} give the model a receptor
+vector it was already trained on, though the receptor itself was held out.
+The 60-position encoding gives 0.589 and 0.599 with 365 distinct receptor
+vectors, and the full residue table 0.583 and 0.592 with 370, against 355 for
+the 65-column encoding. Receptors are matched to alignment rows
+by name here; correcting that matching lowers these rates (Supplementary
+Fig.~1). \textbf{b}, The same question without requiring an exact match, using
+Euclidean distance on standardised columns, scaled by the square root of
+the column count. Each curve begins at the exact-match
+fraction in \textbf{a}; the steep rise above it shows that
+rows which are not exact repeats sit close to one. The three receptor
+encodings track one another throughout. \textbf{c}, Receptors are not merely paired off: 563 of 699 under
+the 65-column encoding, 554 under the 120-column and 551 under the residue
+table share their vector with another receptor, and the largest
+group holds nine. Compounds
+behave differently, with 47 of 216 in groups above one, every one a stereoisomer of another cohort compound. Neither measure extends to a continuous
+embedding, where exact repetition is undefined.

@@ -1,0 +1,948 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parskip}{0.45em}
+\setlength{\parindent}{0pt}
+\newcommand{\cl}[1]{\textbf{#1}}
+
+\title{\textbf{Claims, scope and withdrawals, version 2.5}\\[0.3em]
+\large Project \textit{daejangeum}: evaluation design and transfer of
+human olfactory receptor activity models}
+\author{Ku Kang, CBRN Defense Research Institute}
+\date{24 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{center}
+\fbox{\parbox{0.92\textwidth}{\small
+\textbf{Working document.} The PCM-RF main result is the refit on
+the authors' own compound descriptors, completed on 21 December 2026.
+Figure numbers remain provisional.\\[0.35em]
+\textbf{Corrections in this version.} The compound block of the
+PCM-RF arm is restored to the authors' own descriptors. Versions 1.4
+to 2.4 stated that only five of our compounds appear in the authors'
+odorant table and replaced the block with RDKit descriptors (S12).
+That count came from comparing our internal molecule numbers with
+PubChem identifiers. Matched by structure, all 217 compounds of the
+feature table are in the authors' table, which is in fact how the
+cohort was defined, and the 175 compound columns of the original
+bundle equal columns of the authors' table exactly. The refit on those
+descriptors, run on 21 December on the same folds, is therefore the
+faithful one and is the main result again; the RDKit refit is kept as
+a sensitivity analysis. No verdict changes: PCM-RF does not exceed
+the null on either label under either block. The statement that a
+like-for-like refit is impossible is withdrawn.\\[0.35em]
+Passages marked \textit{internal audit note} record how an analysis
+changed. They exist for traceability and are not carried into the
+manuscript.}}
+\end{center}
+
+\section*{\S0 \quad What changed from version 1.2}
+
+\begin{itemize}[leftmargin=1.4em,itemsep=0.25em]
+\item Claim C4 is now complete for layer two of both model families.
+      The MolOR retraining arm finished on 23 December 2026
+      (50 folds).
+\item New claim \cl{C5} on representation-dependent split strictness.
+\item New scope statements \cl{S7} (training-set size) and
+      \cl{S8} (inherited variant features), and a new \cl{S10}
+      reporting the sensitivity of every test to the correlation
+      term $\rho$.
+\item New withdrawals \cl{N6} (the pocket representation is not
+      blamed) and \cl{N7} (input degeneracy does not explain
+      null-level performance).
+\item Unfavourable consistency is now reported alongside favourable
+      consistency, in C4 and S8.
+\end{itemize}
+
+\textbf{Added in v1.4.}
+\begin{itemize}[leftmargin=1.4em,itemsep=0.25em]
+\item \cl{S2 rewritten.} The compound descriptors of the original
+      PCM-RF work are Dragon 7.0, a commercial and discontinued
+      product covering only the authors' 244 odorants. A like-for-like
+      refit on our cohort is therefore impossible, and the claim is
+      narrowed accordingly.
+\item \cl{S5 extended} into a survey of what is actually available
+      for the published hOR models: weights, training provenance, and
+      feature definitions.
+\item New \cl{S11} on the scikit-learn version dependence of the fold
+      generator, and new \cl{S12} giving the compound feature recipe.
+\item \cl{C5 extended} to the compound axis.
+\end{itemize}
+
+\textbf{Added in v2.0.}
+\begin{itemize}[leftmargin=1.4em,itemsep=0.25em]
+\item \cl{Full numeric audit.} About ninety quantities were
+      recomputed from the source files and matched against the text,
+      including the scikit-learn divergence, which was reproduced by
+      running both versions rather than quoted from memory.
+\item \cl{Table~\ref{tab:six} corrected}: the published-weight
+      \textsc{ec50\_ON} $P$ value is 0.877, not 0.878.
+\item \cl{N7 recomputed} on the current features, with the input
+      definition stated so the figure can be reproduced.
+\end{itemize}
+
+\textbf{Added in v1.8.}
+\begin{itemize}[leftmargin=1.4em,itemsep=0.25em]
+\item \cl{Denominators corrected throughout C5 and S8.} Counts are
+      over the 699 receptors and 216 compounds that occur in the
+      cohort, not the 711 and 217 rows of the feature table. Shared
+      vector counts become 563, 551 and 34.
+\item \cl{S8 decomposition withdrawn.} Its total did not match the
+      cohort and the mapping it rests on is not recoverable from the
+      deposited bundle. N6 no longer depends on it.
+\end{itemize}
+
+\textbf{Added in v1.7.}
+\begin{itemize}[leftmargin=1.4em,itemsep=0.25em]
+\item \cl{C5 rebuilt on three residue-derived representations.} The
+      sequence-embedding contrast is withdrawn as evidence, because an
+      exact-repetition measure is undefined on a continuous embedding;
+      the bound on the claim is stated instead.
+\item \cl{C5 extended} with the nearest-neighbour distance and the
+      shared-vector group sizes, so the degeneracy is shown beyond
+      exact repeats.
+\item \cl{Corrected} the compound-axis fold range, which quoted the
+      \textsc{ec50\_ON} range against the \textsc{ec50\_OFF} mean.
+\end{itemize}
+
+\textbf{Added in v2.5.}
+\begin{itemize}[leftmargin=1.4em,itemsep=0.25em]
+\item \cl{PCM-RF main result restored} to the refit on the authors'
+      compound descriptors; S2, S5 and S12 rewritten; Table 1, the
+      Holm family, the equivalence table, S10 and the compound axis of
+      C5 recomputed.
+\item \cl{Cohort rule stated} (S1): the cohort is the set of pairs
+      whose receptor has a row in the authors' alignment-derived table
+      and whose compound is in the authors' odorant table.
+\item New \cl{S17}: why PCM-RF has no layer one, with the repository inventory.
+\item \cl{S18} rewritten: the 60-position subset the authors selected
+      was refitted on the pinned folds (completed 27 December). It was
+      a statement of deviation; it is now a completed sensitivity
+      analysis, and no cell changes its verdict.
+\item \cl{C1 corrected}: its one-line gloss of the two labels was inverted (the nesting runs \textsc{ec50\_OFF} $\subset$ \textsc{ec50\_ON}); Methods already had it right.
+\item S16 rerun on the restored compound block (completed 25 December); it replaces the
+      earlier run on the RDKit block.
+\end{itemize}
+
+\textbf{Added in v2.4.}
+\begin{itemize}[leftmargin=1.4em,itemsep=0.25em]
+\item \cl{C5 reported at three levels of receptor-to-row matching};
+      the claim about the residue table is narrowed.
+\item \cl{S8 rewritten}: the source of the repetition is measured.
+\item New \cl{S16}: PCM-RF refitted with 76 receptors on their exact
+      rows, fixed as a sensitivity analysis before it was run.
+\end{itemize}
+
+\textbf{Added in v2.3.}
+\begin{itemize}[leftmargin=1.4em,itemsep=0.25em]
+\item \cl{C5 and N7 recomputed on the pinned folds}; new \cl{S15}
+      records which quantities had used other folds and what moved.
+\item Every fold-generating script now asserts the scikit-learn
+      version, and the audit computes the C5 quantities itself rather
+      than reading them from a figure data file.
+\end{itemize}
+
+\textbf{Added in v2.2.}
+\begin{itemize}[leftmargin=1.4em,itemsep=0.25em]
+\item \cl{The protocol's variance form is adopted} throughout, so D1
+      is resolved. Table~\ref{tab:six}, the Holm families, the
+      equivalence tests and the layer-gap family are all recomputed.
+\item \cl{One cell now differs from the null}: MolOR layer two under
+      \textsc{ec50\_ON}, on average precision ($q = 0.033$), in the
+      direction of being worse than the null.
+\item \cl{Equivalence is reported at all three protocol margins}, so
+      D2 is resolved. At the primary margin no cell is equivalent.
+\end{itemize}
+
+\textbf{Added in v2.1.}
+\begin{itemize}[leftmargin=1.4em,itemsep=0.25em]
+\item \cl{C3 rewritten} to state only what analysis protocol v1.2
+      fixes, with the scope of that protocol made explicit.
+\item \cl{The manuscript-leading rule is withdrawn} as
+      unsubstantiated.
+\item New \cl{S14} lists four departures of the transfer analysis
+      from the protocol, with the direction of each.
+\end{itemize}
+
+\textbf{Added in v1.6.}
+\begin{itemize}[leftmargin=1.4em,itemsep=0.25em]
+\item \cl{C2 corrected and extended.} The null reduces to the
+      compound rate under receptor-grouped splits; the governing
+      measurements are now stated and the link to C5 is made explicit.
+\item \cl{S3 rewritten} with the degree-form null under both
+      conventions, recomputed on the same folds rather than cited.
+\item Protocol citations moved from v1.1 to \cl{v1.2}, which is the
+      version that governs this work.
+\end{itemize}
+
+\textbf{Added in v1.5.}
+\begin{itemize}[leftmargin=1.4em,itemsep=0.25em]
+\item The PCM-RF arm was refitted on the rebuilt descriptor block over
+      all fifty folds. The conclusion is unchanged and the numbers in
+      C4 are now final.
+\item \cl{Two cells are shown equivalent to the null}, where v1.4 had
+      one. New \cl{S13} states that the equivalence tests are not
+      corrected for multiplicity.
+\item \cl{S6 is resolved}: per-pair scores were written during the
+      refit and are deposited.
+\item \cl{S10 rewritten.} Neither PCM-RF cell is significant at any
+      $\rho$ in the table, so the sensitivity is now reported rather
+      than conceded. (True of the RDKit run then in use; on the
+      authors' descriptors the \textsc{ec50\_off} cell reaches
+      $P = 0.036$ at $\rho = 0$ only, see S10.)
+\item \cl{C5 extended again}: the authors' full residue table is almost
+      as degenerate as the 27-position subset taken from it.
+\end{itemize}
+
+\section*{\S1 \quad What this manuscript claims, in one paragraph}
+
+Published human olfactory receptor (hOR) activity models are
+evaluated under designs that differ from each other in three
+respects that we show to be decisive: the label the model is asked
+to predict, the baseline against which skill is measured, and the
+representation through which a grouped split is enforced. We hold
+the architectures fixed, re-fit them on identical receptor-grouped
+folds, and score them against a marginal null built from the same
+folds. Under this design, five of six model-and-label cells sit at
+or below the null, and the one cell that exceeds it is the cell
+whose published weights were fitted on a database that contains the
+evaluation pairs. The third of these three respects, the
+representation, is established here on a cohort whose input
+degeneracy is predominantly a property of our own receptor-to-row
+mapping rather than of the published resource, and the claim is
+correspondingly qualified in \S3 (S8); it is stated as a general
+property of grouped splits, not as a defect attributed to any
+published pocket encoding.
+
+\section*{\S2 \quad Claims}
+
+\subsection*{C1 \quad The label changes the conclusion}
+
+The two activity labels in common use are nested, not alternative.
+\textsc{ec50\_OFF} follows the responsive flag on a dose-response
+record; \textsc{ec50\_ON} treats a reported potency as itself a
+response. All \cl{1{,}506} \textsc{ec50\_OFF} positives are
+\textsc{ec50\_ON} positives, and \textsc{ec50\_ON} adds \cl{822}
+more, every one a dose-response record. They are not
+interchangeable. Across every model arm tested,
+the sign and the magnitude of the gap to the null differ between
+the two labels, and in the MolOR retraining arm they differ in
+direction (Table~\ref{tab:six}).
+
+\subsection*{C2 \quad The baseline changes the conclusion}
+
+We define a \textit{marginal null} that scores a receptor-compound
+pair as the product of the receptor's and the compound's positive
+rates in the training fold, with a global-mean fallback for groups
+unseen in training.
+
+Under the receptor-grouped splits used throughout, every test
+receptor is unseen by construction, so the receptor factor takes the
+fallback value on every test row and is constant. Measured over all
+fifty folds, the fraction of test rows whose receptor appeared in
+training is \cl{0.0000}, with zero variation and zero maximum. The
+null therefore does not act as a product in this regime. It reduces
+to the compound positive rate alone, up to a positive constant, and
+almost every test row carries a compound rate estimated from training
+(\cl{0.9984} of rows under \textsc{ec50\_OFF} and \cl{0.9985} under
+\textsc{ec50\_ON}, lowest fold $0.9925$). What neither model
+outperforms is therefore a baseline that uses no receptor information
+at all. This connects C2 to C5: the receptor inputs are degenerate in
+feature space, and the models do not convert receptor identity into
+ranking ability beyond what compound frequency already supplies.
+
+This null is not a straw man, and it is not the lenient choice. It
+reaches AUROC $0.795$ under \textsc{ec50\_OFF} and $0.838$ under
+\textsc{ec50\_ON} on receptor-grouped test folds, against $0.693$ and
+$0.644$ for a degree-form null under the convention most favourable
+to that comparator (S3). Reported AUROC values in this literature
+that are taken as evidence of learned chemistry are in the same range.
+
+\textit{Internal audit note.} The reduction was stated in analysis
+protocol v1.2 of 16 December 2026 but was not carried into the claims
+document until now. Earlier versions described the null in product
+form in C2 while S3 already wrote it as a compound rate. The two
+statements are now reconciled. The recomputation reported here
+reproduces the stored per-fold null AUROC to $2.2 \times 10^{-16}$ on
+both labels, so the correction is to the description, not to any
+number.
+
+\subsection*{C3 \quad What the protocol fixes, and what it does not}
+
+Analysis protocol version 1.1 was frozen on 15 December 2026 and
+amended to version 1.2 on 16 December 2026. The result files reported
+here carry dates of 21 to 24 December 2026, so they postdate both
+versions. The protocol fixes, and this work follows: the fold
+generator (\texttt{StratifiedGroupKFold} grouped by receptor, $K=5$,
+seeds $42, 0, 1, 7, 2025$, giving $J=25$ realisations per condition);
+$K=5$ itself, with the pilot over $K \in \{5,10,20,40\}$ that settled
+it; the definition of the marginal null and its fallback rule; the
+reduction of that null under a grouped split, together with the
+requirement to publish the seen and fallback fractions per cell;
+the treatment of an external degree-form null, including the
+requirement to report both fallback conventions; the two label
+definitions and the rule that a label-dependent claim is reported as
+label-dependent; Holm--Bonferroni correction within a family; and the
+set of equivalence margins $\{0.01, 0.02, 0.05\}$ with two one-sided
+tests.
+
+The protocol does not cover everything this document reports. It was
+written for the 40{,}974-pair matrix and for learners we fit
+ourselves. The transfer analysis reported here runs on the
+27{,}231-pair cohort and on two published model families, and its
+design was not fixed in advance. Four specific departures are listed
+in S14. Two of the four, the variance form and the choice of
+equivalence margin, are resolved in this version by following the
+protocol; the remaining two, the choice of estimand and the scope of
+the cohort, are limitations and are stated as such rather than as
+pre-specification.
+
+\textit{Internal audit note.} Versions 1.3 to 2.0 of this document
+stated that the protocol fixed $\rho = 0.25$, that $\pm 0.05$ was
+\textit{the} pre-registered margin, and that a rule named in advance
+which result would lead the manuscript. The protocol contains no
+$\rho$, names $0.02$ as its primary margin among three, and contains
+no leading rule; the stage-two design document of 19 December does not
+contain one either. The earliest file carrying that rule is claims
+v1.3, written after the result on which the rule turns. The rule is
+withdrawn. Nothing computed changes: the manuscript's emphasis is
+argued from the evidence in C2 and C5, not from a prior commitment.
+
+\subsection*{C4 \quad Refit under a common design, the published
+models do not exceed a marginal null}
+
+Both families were re-fitted on our folds with their architectures
+unchanged. PCM-RF completed 50 folds; MolOR completed 50 folds.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Six model-and-label cells. $\Delta$ is model minus
+marginal null on the same folds. $P$ is the unadjusted two-sided
+Nadeau--Bengio $P$ value, computed with the variance form the protocol
+writes, $s^2(1/J + n_{\text{test}}/n_{\text{train}})$, which at $K=5$
+inflates the standard error by $2.693\times$. Each row is a separate
+question, so no within-table correction is applied; Holm correction
+within each arm's family of four is reported in the text and the
+sensitivity to this variance choice in S10.}
+\label{tab:six}
+\begin{tabular}{llrrrr}
+\toprule
+Arm & Label & $\Delta$AUROC & $P$ & $\Delta$AP & folds $>0$\\
+\midrule
+PCM-RF, published weights & both & \multicolumn{4}{c}{not estimable (see S5)}\\
+PCM-RF, refit (layer two) & \textsc{off} & $+0.0167$ & $0.417$ & $+0.0444$ & 16/25\\
+PCM-RF, refit (layer two) & \textsc{on}  & $+0.0041$ & $0.671$ & $-0.0175$ & 12/25\\
+MolOR, published weights  & \textsc{off} & $+0.1269$ & $8\times10^{-9}$ & $+0.2109$ & 25/25\\
+MolOR, published weights  & \textsc{on}  & $+0.0061$ & $0.861$ & $-0.0546$ & 14/25\\
+MolOR, refit (layer two)  & \textsc{off} & $-0.0079$ & $0.712$ & $+0.0072$ & 9/25\\
+MolOR, refit (layer two)  & \textsc{on}  & $-0.0598$ & $0.037$ & $-0.1627$ & 1/25\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Holm correction is applied within each arm's layer-two family of
+four cells, the two arms being separate families. PCM-RF gives
+$q = 1.000$, $0.736$, $1.000$, $1.000$: no cell differs from the null.
+MolOR gives $q = 1.000$, $1.000$, $0.112$, $0.033$, so one cell does
+differ, and in the direction of being \textit{worse} than the null:
+average precision under \textsc{ec50\_ON}, where the refit model loses
+$0.163$ and no fold of twenty-five is positive. The AUROC cell of the
+same pair has an unadjusted $P = 0.037$ and a confidence interval
+$[-0.116, -0.004]$ that excludes zero, but $q = 0.112$ after
+correction, so it is reported as a difference that the corrected test
+does not establish.
+
+Equivalence is assessed at all three margins the protocol lists. At
+its primary margin of $\pm 0.02$ AUROC no cell is equivalent to the
+null, and at $\pm 0.01$ none is either. At the widest listed margin of
+$\pm 0.05$ two cells are: the PCM-RF layer-two \textsc{ec50\_ON} cell
+(TOST $P < 0.001$; 95\% confidence interval $[-0.016, +0.024]$) and
+the MolOR layer-two \textsc{ec50\_OFF} cell ($P = 0.029$).
+
+\begin{center}
+\small
+\begin{tabular}{llccc}
+\toprule
+Arm & Label & $\delta = 0.01$ & $0.02$ & $0.05$\\
+\midrule
+PCM-RF, refit & \textsc{off} & $0.628$ & $0.435$ & $0.056$\\
+PCM-RF, refit & \textsc{on}  & $0.272$ & $0.055$ & $\mathbf{<0.001}$\\
+MolOR, refit  & \textsc{off} & $0.461$ & $0.286$ & $\mathbf{0.029}$\\
+MolOR, refit  & \textsc{on}  & $0.961$ & $0.922$ & $0.640$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The equivalence claim therefore holds only at a margin of $0.05$
+AUROC, which is a fifth of the distance between the null and a perfect
+ranker on these folds, and not at the margin the protocol names as
+primary. Stated that way it is a weaker result than v2.1 reported, and
+the margin is quoted with every mention of it. See S13 on
+multiplicity.
+
+\paragraph{Consistency in both directions.} Per-seed signs are
+reported for both labels, including where they run against our own
+reading. The PCM-RF layer-two \textsc{ec50\_OFF} gap is positive in
+all five seeds ($+0.011$, $+0.017$, $+0.022$, $+0.006$, $+0.012$):
+the mean effect is small and the corrected test does not reject, but
+the sign is stable across every seed we ran, and that is evidence
+against the reading we favour. The same arm under
+\textsc{ec50\_ON} is negative in all five seeds ($-0.008$, $-0.008$,
+$-0.012$, $-0.001$, $-0.003$), which runs the other way. We give both
+because giving only one would be selective.
+
+\subsection*{C5 \quad Split strictness is a property of the
+representation, not of the splitter}
+
+A receptor-grouped split is only as strict as the representation
+through which receptors are told apart. The published feature table
+holds 711 receptor rows, of which \cl{699} occur in the 27,231 pairs
+and therefore enter the splits; counts below are over those. The 699
+resolve to \cl{355} distinct pocket-residue inputs. The fraction of
+test pairs possessing a training pair with an identical model input
+is \cl{0.608} under \textsc{ec50\_OFF} (range 0.499--0.691 across
+folds) and \cl{0.621} under \textsc{ec50\_ON} (range 0.551--0.711).
+Holding a receptor out of training therefore does not hold its input
+out.
+
+The degeneracy is not confined to exact repeats, and it is not a
+matter of isolated pairs. Standardising the columns and measuring the
+distance from each test row to its nearest training receptor, the
+cumulative curve starts at the exact-match fraction and rises steeply
+just above it, so test rows that are not exact repeats sit close to
+one. Counting the groups of receptors that share a vector,
+\cl{563 of 699} receptors under the pocket encoding and
+\cl{551 of 699} under the full residue table share their input with
+at least one other receptor, and the largest group holds
+\cl{nine}.
+
+With receptors matched to alignment rows by name, as in the main
+analysis, the 60-position subset the authors selected for their released
+predictions, which enters as \cl{120} columns over \cl{53} of its
+positions, resolves to \cl{365} distinct inputs with twin rates of
+\cl{0.589} and \cl{0.599} and \cl{554} of 699 receptors sharing a
+vector. The authors' full table of 398 residue features resolves to
+\cl{370} distinct inputs across the same 699 receptors and gives twin
+rates of \cl{0.583} and \cl{0.592} under the two labels (fold ranges
+0.477--0.650 and 0.518--0.659). Neither differs much from the
+27-position subset taken from the same table.
+
+That near-equality is partly produced by the matching. The name-matched
+row agrees with the receptor's own sequence at every aligned position
+for \cl{486} of the 699 receptors; for \cl{76} the alignment holds a
+different row that the sequence fits exactly, and for \cl{137} no row
+does (S8). Moving the 76 to their exact rows, which involves no
+inference, lowers the pocket twin rate to \cl{0.573} and \cl{0.588}
+and the residue-table rate to \cl{0.465} and \cl{0.471}. Reading the
+137 from their own sequence as well, by a procedure with a measured
+error of about 0.4\% per column, lowers them to \cl{0.527} and
+\cl{0.545} and to \cl{0.296} and \cl{0.299}. Under the strictest
+correction the pocket twin rate therefore falls only from \cl{0.608} to
+\cl{0.527}, with \cl{493 to 536} of 699 receptors still sharing a vector,
+while the residue table falls from \cl{0.583} to \cl{0.296}. An earlier version of this
+document concluded that what fails to separate the receptors is the
+residue encoding itself. That sentence is \cl{withdrawn}: for the
+full table the larger part of the failure was our matching.
+
+This claim is bounded to representations of that kind. MolOR consumes
+a continuous sequence embedding in which all 711 receptors are
+distinct, so an exact-repetition measure reads \cl{0.000} there by
+construction and carries no information about how strict the split
+is. Extending the distance-based measure to that representation would
+require a scale choice across representations of different dimension
+and provenance, which the protocol does not fix, so no such
+comparison is reported and no degeneracy is claimed for
+embedding-based models.
+
+The same holds, less severely, on the compound axis. Of the 217
+compounds in the table, \cl{216} occur in the cohort and resolve to
+\cl{188} distinct descriptor inputs, and under a
+compound-grouped split the fraction of test pairs with an
+input-identical training twin is \cl{0.226} under \textsc{ec50\_OFF}
+(range 0.050--0.538) and \cl{0.201} under \textsc{ec50\_ON}
+(range 0.015--0.407). \cl{Forty-seven of the 216} compounds share a
+descriptor vector with at least one other compound. All 47 are
+stereoisomers, or forms without stated stereochemistry, of a
+constitution that another cohort compound has: they fall in 19 groups
+of two or three, each carried on one row of the authors' table, and
+no sharing is produced by the column filter (188 rows, 188 distinct
+vectors). They account for 6{,}441 of the 27{,}231 pairs. This is
+the ordinary blindness of constitution-level descriptors to
+stereochemistry and should be described as that, not as a collapse of
+the descriptor block. Grouped
+splits leak through the representation on both axes; the pocket
+encoding is the more extreme case, not the only one.
+
+The operational consequence is that a grouped hold-out should be
+reported as \textit{input-disjoint} rather than as independent, and
+the disjointness should be measured in the representation the model
+actually consumes.
+
+\section*{\S3 \quad Scope and qualifications}
+
+\begin{description}[leftmargin=2.6em,style=nextline,itemsep=0.4em]
+
+\item[S1 Database.] All pairs derive from M2OR. The evaluation
+cohort is \cl{27{,}231} pairs over \cl{699} receptors and
+\cl{216} compounds. Feature matrices carry 711 receptor rows and
+217 compound rows; the larger figures describe the matrices, not
+the cohort, and are not used as cohort counts anywhere in the
+manuscript. The cohort is defined by coverage of the PCM-RF inputs:
+a pair enters when its receptor has a row in the table derived from
+the authors' alignment and its compound is in the authors' odorant
+table of 244. Of 36{,}319 pairs meeting the first condition, over 662
+molecules, \cl{216} molecules meet the second and none of the other
+446 does. The feature table holds 217 compounds, one of which has no
+pair with a covered receptor; \cl{197} of the 217 have a row of identical stereochemistry in the
+authors' table and \cl{20} match on constitution alone (S12). Every model and the null are evaluated on this
+one cohort.
+
+\item[S2 What was re-fitted.] We re-fit published architectures
+without tuning them, and a tuned version of either could exceed the
+null. For the PCM-RF arm the architecture (random forest, 1001 trees,
+\textit{mtry} tuned over five values by inner five-fold
+cross-validation on precision), the receptor encoding (the 27 pocket
+positions, three physicochemical scores each) and the compound
+descriptors are all the authors'. The descriptors are the Dragon 7.0
+values in the authors' released odorant table; Dragon itself is
+commercial and discontinued, so they cannot be recomputed, but the
+released values cover every compound of our cohort. The authors'
+column filter (near-zero variance, then pairwise correlation above
+0.8) applied to our 217 rows keeps \cl{175} of the 3{,}850 columns,
+which with the 65 receptor columns gives \cl{240} features. Versions
+1.4 to 2.4 of this document said the compound block had to be
+replaced; that was wrong, and S12 records how.
+
+\item[S3 One null family.] Results are stated against a marginal
+null of the rate form, which under these splits is the compound
+positive rate $k_c / n_c$ up to a positive constant, for the reason
+given in C2. A degree-form null ($k_r k_c / m$) was recomputed on the
+same fifty folds for this version. Its behaviour on a held-out group
+turns on a convention that the source does not fix, so both are
+reported. Assigning an unseen group degree zero makes the score
+vector constant on every one of the fifty folds, and the area exactly
+\cl{0.500}. Assigning it the training-fold mean degree, the
+convention most favourable to that comparator, gives AUROC
+\cl{0.693} under \textsc{ec50\_OFF} and \cl{0.644} under
+\textsc{ec50\_ON}. The rate form is the harder null of the two, and
+no comparison is reported under one convention alone.
+
+\item[S4 Receptor grouping only.] Folds are grouped by receptor.
+A compound-grouped or doubly-grouped design is a separate question
+and is not addressed.
+
+\item[S5 What the published models actually release.] We surveyed
+the four published hOR activity models we could identify for whether
+a layer-one evaluation on our cohort is possible at all.
+
+\begin{center}
+\small
+\begin{tabular}{lccc}
+\toprule
+Model & weights public & training set public & features reproducible\\
+\midrule
+PCM-RF & no & yes & values released, not recomputable\\
+MolOR & yes & yes & yes\\
+OdoriFy & yes & no & yes\\
+Receptor2Odorant & no & yes & yes\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Only MolOR satisfies all three, and it is the arm whose published
+weights were fitted on a database containing our evaluation pairs.
+For OdoriFy the 6{,}153 training pairs were compiled from the
+literature to March 2020 and are not deposited, so the overlap with
+our cohort cannot be measured and a layer-one result could not be
+interpreted; its output is also a two-class agonist call, which does
+not address \textsc{ec50\_ON}. For Receptor2Odorant no trained
+weights are released. The single cell that exceeds the null is
+therefore not a cell we selected: it is the only one the field
+currently makes estimable.
+
+\item[S6 Per-pair scores.] Per-pair scores are deposited for every
+arm. The first PCM-RF transfer run stored fold-level summaries only;
+the refit on the rebuilt descriptor block writes each fold's scores as
+it proceeds, giving \cl{272{,}310} scored pairs, which is the 27{,}231
+pairs of the cohort under five seeds and two labels. Fold AUROC
+recomputed from the per-pair file matches the summary table to
+machine precision.
+
+\item[S7 Training-set size.] A shortage of training data is not
+available as a common explanation for both arms. PCM-RF layer two
+trains on roughly \cl{21{,}785} pairs per fold against the
+\cl{1{,}080} pairs of the original work, as its notebook's own output
+states, and still sits at the null. Our reconstruction of that
+training set holds \cl{1{,}076} pairs; the four-pair difference is
+unexplained and immaterial to the twentyfold comparison, and the
+manuscript should quote the authors' figure. For the MolOR arm the
+direction is reversed: layer two trains on roughly \cl{19{,}606}
+pairs per fold against \cl{46{,}700} upstream, so size remains an
+alternative explanation for that arm alone, and we say so rather
+than generalising the PCM-RF result to it.
+
+\item[S8 Where the degeneracy comes from.] The receptor block is
+read from the authors' alignment of 1{,}804 rows over 214 positions,
+and all 398 columns of the table used here reproduce exactly from it.
+Each cohort sequence was matched to the row carrying its gene name, so
+the 699 sequences draw on \cl{370} rows. Testing every sequence
+against every row gives three groups: \cl{486} whose name-matched
+row fits exactly; \cl{76} for which a different row fits exactly, a
+named variant of the same gene in 71 of them; and \cl{137} for which
+no row fits, eight of them lacking more than ten columns even on
+their best row (truncated sequences among them). The script that
+produced the original matching is no longer in hand; the matching
+itself is recovered from the bundle and deposited as a table.
+
+The repetition in C5 therefore has two sources that can now be
+separated. Under name matching \cl{563} of 699 receptors share a
+pocket vector; with the 76 on their exact rows \cl{536} do; with the
+137 also read from their own sequence \cl{493} do. For the residue
+table the corresponding counts are \cl{551}, \cl{458} and
+\cl{290}. The second step rests on an anchoring procedure validated
+on the 76 receptors whose exact row is known: anchored on the wrong
+row, it recovers \cl{0.9962} of cells and the whole row for 60 of
+76. Versions up to v2.3 said this decomposition could not be
+recovered, and an earlier decomposition was withdrawn in v1.8; the
+figures here replace both. The figure of 0.608 remains specific to
+this cohort and to name matching.
+
+\item[S9 Sign tests.] Fold-level sign tests are reported for
+consistency only. Folds within a seed are not independent, so the
+test is anticonservative; a seed-level sign test with five seeds has
+a two-sided $P$ floor of $0.0625$ and cannot reach significance.
+Neither form is used to support or to overturn a claim.
+
+\item[S10 Dependence on $\rho$.] The Nadeau--Bengio correction
+requires an assumed train-test correlation $\rho$. The protocol does
+not name one; it writes the correction with the ratio
+$n_{\text{test}}/n_{\text{train}}$, which at $K=5$ equals $0.25$ and
+is what $\rho = 0.200$ would give. That is the form used throughout
+this version. The grid below reports what the choice costs, and the
+protocol's point is marked. Earlier versions of this document used
+$\rho = 0.250$, a $3.055\times$ inflation against the protocol's
+$2.693\times$, which was more conservative and raised every $P$ value
+of difference.
+
+\begin{center}
+\small
+\begin{tabular}{lccccc}
+\toprule
+ & $\rho = 0$ & $0.1$ & $\mathbf{0.2}$ & $0.25$ & $0.5$\\
+\midrule
+PCM-RF layer two, \textsc{off}, $\Delta$AUROC & $0.036$ & $0.264$ & $\mathbf{0.417}$ & $0.474$ & $0.667$\\
+PCM-RF layer two, \textsc{on}, $\Delta$AUROC & $0.258$ & $0.556$ & $\mathbf{0.671}$ & $0.708$ & $0.822$\\
+MolOR layer two, \textsc{on}, $\Delta$AUROC & $4\times10^{-6}$ & $0.005$ & $\mathbf{0.037}$ & $0.064$ & $0.256$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Under any correction in the table no PCM-RF cell differs from the
+null. With no correction at all ($\rho = 0$) the \textsc{ec50\_OFF}
+cell would reach $P = 0.036$, which is the reading an uncorrected
+paired test over 25 folds would give and is the reason the correction
+is applied. That cell's effect is $+0.0167$ AUROC and the equivalence
+test does not resolve it ($P = 0.056$ at the widest margin), so it is
+small, positive and underdetermined rather than null; the
+\textsc{ec50\_ON} cell is equivalent to the null at $0.05$ and falls
+just short at the primary margin ($P = 0.055$). The gap between
+MolOR's published weights and its refit remains significant at every
+$\rho$ in the table.
+
+\item[S11 The folds depend on the library version.] The fold
+generator is scikit-learn's \texttt{StratifiedGroupKFold}. Its
+assignment changed after version 1.5.2, which is the version used
+throughout. Regenerating the folds under 1.9.1 moves fold sizes by up
+to \cl{836} pairs and the null AUROC by up to \cl{0.068}, which is
+larger than several of the effects reported here. Under 1.5.2 all
+fifty folds reproduce exactly: maximum absolute difference in null
+AUROC $0.000$, maximum difference in fold size $0$. The deposit pins
+the version, and an attempt to reproduce these numbers on a later
+release will not match.
+
+\item[S12 The RDKit compound block: \cl{withdrawn as the main
+input}, kept as a sensitivity analysis.] On 24 December the compound
+block was rebuilt from RDKit descriptors on the ground that the
+original 175 columns could not be traced and that only five of our
+compounds were in the authors' table. Both grounds were false. The
+comparison had set our internal molecule numbers against PubChem
+identifiers, which coincide for five entries by chance. Matched by
+structure, each of the 217 compounds carries a row of the authors'
+table exactly, and all 175 columns are columns of that table. The
+217 draw on \cl{188} distinct rows, because stereoisomers of one constitution
+share a row. Recomputed from the two source tables
+(\texttt{compound\_share.py}): 197 compounds have a row of identical
+stereochemistry, one of them matched from its SMILES because M2OR
+gives it no InChIKey, and 20 match on constitution only, nine because
+M2OR records no stereochemistry. Thirteen compounds sit on the row of
+another stereoisomer although their own exists; for twelve the 175
+retained columns are identical on the two rows, and for
+(\textit{S})-citronellol (10 pairs) two columns differ by 0.001.
+Earlier counts of 200 and 17 in this document's drafts are superseded
+by these.
+
+The RDKit refit (164 descriptors after dropping 53 of zero variance,
+229 features in all, same folds) is retained as a sensitivity
+analysis. It gives $+0.0137$ ($P = 0.535$) and $-0.0066$
+($P = 0.603$) in AUROC against the null, with Holm $q = 1.000$,
+$0.759$, $1.000$, $0.759$, against $+0.0167$ and $+0.0041$ on the
+authors' descriptors. Fold by fold the authors' descriptors give the
+higher AUROC in 19 of 25 folds under \textsc{ec50\_OFF} and 22 of 25
+under \textsc{ec50\_ON}, by a mean of $0.003$ and $0.011$. Neither
+block lifts the model above the null.
+
+\item[S13 Equivalence tests are not corrected for multiplicity.] Two
+one-sided tests are reported for all six cells of
+Table~\ref{tab:six} at all three margins the protocol lists, and the
+margin is named wherever an equivalence result is quoted. The $P$
+values are not
+adjusted across the six cells. We report them for all six rather than
+only for the cells that pass, so that the test cannot be read as
+having been applied selectively, and we do not treat an equivalence
+result as carrying the same weight as the Holm-corrected tests of
+difference.
+
+\item[S14 Departures from the analysis protocol.] The protocol was
+written for the 40{,}974-pair matrix and for learners we fit
+ourselves. The transfer analysis departs from it in four ways.
+
+\begin{enumerate}[label=\textbf{D\arabic*.},leftmargin=2.2em,itemsep=0.25em]
+\item \textbf{Variance form. \cl{Resolved in v2.2.}} The protocol
+writes the Nadeau--Bengio correction as
+$s^2(1/J + n_{\text{test}}/n_{\text{train}})$, which at $K=5$
+inflates the standard error by $2.693\times$. Versions up to v2.1 used
+$s^2(1/J + \rho/(1-\rho))$ with $\rho = 0.25$, giving $3.055\times$:
+more conservative, so every $P$ value of difference was larger than
+the protocol's form gives. Every number in this version uses the
+protocol's form. Two results move. The MolOR layer-two
+\textsc{ec50\_on} average-precision cell goes from $q = 0.072$ to
+$q = 0.033$ and now differs from the null; the AUROC cell of the same
+pair goes from a confidence interval of $[-0.123, +0.004]$ to
+$[-0.116, -0.004]$, which excludes zero, while its corrected $q$ stays
+above $0.05$. Both moves are against the models and neither was
+foreseeable from the earlier numbers, which is why the leading rule
+withdrawn in v2.1 could not have been applied honestly: that rule
+turned on whether this interval contained zero.
+\item \textbf{Choice of margin. \cl{Resolved in v2.2.}} The protocol
+lists margins $\{0.01, 0.02, 0.05\}$ and names $0.02$ as primary.
+Versions up to v2.1 reported $0.05$ alone. All three are now reported
+for every cell. At the primary margin no cell is equivalent to the
+null (PCM-RF layer two \textsc{ec50\_on} $P = 0.055$, MolOR layer two
+\textsc{ec50\_off} $P = 0.286$); the two equivalence results hold at
+$0.05$ only, and the margin is named wherever they are quoted.
+\item \textbf{Primary estimand.} The protocol's primary unit is the
+held-out group, with a DeLong paired variance and random-effects
+pooling, and it defines the fold-level difference as secondary. The
+transfer analysis reports the fold-level difference only. The
+group-level estimand was not computed for the transfer arms.
+\item \textbf{Scope.} The 27{,}231-pair cohort, the layer-one and
+layer-two design and the restriction to compounds in the authors' table are not described in
+the protocol. They were settled during the work and are documented
+here rather than in advance.
+\end{enumerate}
+
+D1 and D2 are resolved in this version. D3 and D4 are limitations of
+this analysis and are stated as such.
+
+\item[S15 Fold provenance of the representation measurements.]
+\texttt{StratifiedGroupKFold} returns different folds under
+scikit-learn 1.5.2 and 1.9.1 (the divergence is itself reported in the
+manuscript). All model results and the marginal null were produced
+under 1.5.2. Four scripts that regenerate the folds for descriptive
+measurements carried no version assertion and were run under 1.9.1:
+the twin rates and nearest-neighbour distances of C5, the null-score
+distributions of the design figure, and the oracle of N7. On the
+pinned folds the pocket twin rate is $0.608$ and $0.621$ (previously
+$0.608$ and $0.616$), the residue-table rate $0.583$ and $0.592$
+($0.581$ and $0.588$), and the oracle average precision
+moved in the third decimal place. The compound-axis rate and the
+oracle were recomputed again in v2.5 on the restored compound block
+and their current values are in C5 and N7. Counts that do not depend on folds
+(distinct vectors, shared-vector groups) are unchanged, as are the
+seen fractions, the null AUROC and the degree-form null of C2, which
+were recomputed on the pinned folds and agree with the stored values
+to the last digit. Every script that generates folds now asserts the
+version, the two that compare versions excepted.
+
+\item[S16 PCM-RF sensitivity to the row matching.] The main PCM-RF
+result was obtained on the name-matched receptor block. Before the
+following run its status was fixed: the main result stands as
+reported, and the run is a sensitivity analysis. The 76 receptors of
+S8 were moved to their exact rows, which changes the pocket vector of
+\cl{16} receptors and \cl{818} of the 27{,}231 pairs, and the model
+was refitted on the same 50 folds with each fold's originally selected
+\texttt{mtry} and no new inner search. The run reported here is on the
+authors' compound descriptors, the block of the main result; an
+earlier run of the same design on the RDKit block of S12 is kept on
+file and is not reported. Differences from the null are
+$+0.0168$ ($P = 0.413$) and $+0.0043$ ($P = 0.669$) in AUROC under the
+two labels, against $+0.0167$ and $+0.0041$ in the main run; Holm
+$q = 1.000$, $0.811$, $1.000$, $1.000$; equivalence at the three
+margins is $0.630$, $0.437$, $0.056$ and $0.282$, $0.061$, $<0.001$.
+Per-fold AUROC changes by a mean of \cl{$+0.0001$} under each label,
+with a largest single change of $-0.0086$. No cell
+changes its verdict. The 137 receptors without an exact row were not
+re-derived for a model fit, because that would put the output of a
+post hoc procedure with known error into the model; they remain on
+their name-matched rows in both runs, and this is a limitation.
+
+\item[S17 PCM-RF has no layer one, and none is constructed.] The
+authors' repository (\texttt{chemosim-lab/OlfactoryReceptors}, commit
+\texttt{9fc50b3} of 7 December 2021, 32 files, no tagged release)
+holds the notebook, the input tables and output tables, and no
+serialised model; the notebook fits its final forest in memory and
+writes only predictions. Those predictions cover \cl{1{,}444} pairs
+over four odorants, of which \cl{205} are cohort pairs (three
+compounds, 12 and 23 positives under the two labels), too few and too
+narrow to stand as a cell. A forest refitted by us on the authors'
+\cl{15{,}728} training pairs would not be their published model, and
+by gene name and compound \cl{9{,}456} of the 27{,}231 cohort pairs
+are themselves among those training pairs, so its score on the cohort
+would largely be a score on its own training data. The cell is
+therefore reported as not estimable. The overlap count is by gene name
+and is a lower bound on shared measurements only in that sense: it
+does not separate sequence variants of one gene.
+
+\item[S18 PCM-RF sensitivity to the residue subset.] Their work reports
+five candidate residue subsets and selects the 60-position one for its
+released predictions, stating that the five do not differ significantly
+from one another in cross-validation. The main arm here uses the
+27-position subset, the variant we validated against their released
+cross-validation table. Before the following run its status was fixed:
+the main result stands as reported, and the run is a sensitivity
+analysis. The design was settled in two stages: the inner
+\texttt{mtry} search was first dropped because it was not affordable on
+the machine then available, and it was restored once a sixteen-core
+machine made the authors' protocol feasible, a change made before any
+fold of the run reported here. The 60-position subset was refitted on the same 50 folds, with
+the authors' inner search over \texttt{mtry}, the authors' compound block
+and nothing else altered. Seven of its positions are absent from the
+released alignment-derived table, so the subset enters as \cl{53}
+positions and \cl{120} columns, giving \cl{295} features against the
+\cl{240} of the main arm. That the folds are the same was checked rather
+than assumed: the null, which depends only on the split, reproduces on
+all \cl{50} folds to machine precision, and every test part holds the
+same pairs. Differences from the null are \cl{$+0.0190$} ($P = 0.390$)
+and \cl{$-0.0072$} ($P = 0.588$) in AUROC under the two labels, against
+$+0.0167$ and $+0.0041$ in the main run, and \cl{$+0.0544$}
+($P = 0.113$) and \cl{$-0.0709$} ($P = 0.164$) in average precision,
+against $+0.0444$ and $-0.0175$; Holm $q = 0.781$, $0.451$, $0.781$,
+$0.491$; equivalence at the three margins is $0.659$, $0.483$, $0.084$
+and $0.416$, $0.168$, $0.002$. Per-fold AUROC moves by a mean of
+$+0.0024$ under ec50\_OFF, up in 15 of 25 folds ($P = 0.662$), and by
+$-0.0113$ under ec50\_ON, up in 4 of 25 ($P = 0.118$); the largest
+single change is $-0.0496$. No cell changes its verdict, and neither
+subset departs significantly from the null under either label. The seven
+absent positions mean this is the 53-position realisation of the
+authors' subset rather than the subset itself, and that is a
+limitation.
+
+\end{description}
+
+\section*{\S4 \quad Withdrawn or never claimed}
+
+\begin{description}[leftmargin=2.6em,style=nextline,itemsep=0.35em]
+\item[N1] We do not claim the published models are without value.
+\item[N2] We do not claim any wet-laboratory result. The study is
+entirely in silico.
+\item[N3] We do not claim a new predictor of hOR activity.
+\item[N4] We do not claim the marginal null is the only or the best
+baseline.
+\item[N5] We do not claim the published evaluations were conducted
+in bad faith.
+\item[N6] \cl{Withdrawn.} An earlier draft stated that the
+published pocket representation cannot resolve olfactory receptors.
+S8 now shows why that could not be claimed: the published alignment
+does distinguish variants, carrying separate named rows for 71 of the
+76 receptors we had matched to a reference row. Part of the
+repetition was ours. What can be said is narrower and is in C5: the
+pocket twin rate falls only from \cl{0.608} to \cl{0.527} after the matching
+is corrected, while the full table falls to \cl{0.296}.
+\item[N7] \cl{Withdrawn.} An earlier draft proposed that input
+degeneracy caps achievable performance and thereby explains
+null-level results. Take a distinct input to be a distinct pair of
+pocket-encoding and compound-descriptor vectors, which is what
+PCM-RF consumes; the cohort holds \cl{20{,}709} of them. An oracle
+that assigns the empirically optimal score to each reaches AUROC
+\cl{0.9960 \pm 0.0010} (\textsc{off}) and
+\cl{0.9962 \pm 0.0012} (\textsc{on}), with average precision
+\cl{0.9188} and \cl{0.9478}, even though \cl{38.8\%} and
+\cl{29.6\%} of positives respectively share an input with a
+negative. The observed results sit near $0.80$ and $0.84$, far
+below that ceiling, so degeneracy does not impose it and the
+hypothesis is withdrawn. The figures above were recomputed for
+version 2.0; those in earlier versions came from the superseded
+compound features and did not state which input definition they
+used, which is why the discrepancy went unnoticed.
+\end{description}
+
+\section*{\S5 \quad Claim to evidence}
+
+\begin{center}
+\small
+\begin{tabular}{p{1.1cm}p{6.1cm}p{6.6cm}}
+\toprule
+Claim & Evidence & Location\\
+\midrule
+C1 & Six-cell table, sign reversal between labels &
+Table~\ref{tab:six}; Fig.~C2a\\
+C2 & Null AUROC $0.795$ / $0.838$ on grouped folds; receptor factor
+constant (fraction $0.0000$ over 50 folds); degree-form null $0.693$
+/ $0.644$ &
+Table~\ref{tab:six}; Methods; S3\\
+C3 & Protocol v1.2, frozen 16 December 2026, before the runs; four
+departures of the transfer analysis from it &
+Supplementary protocol; S10; S14\\
+C4 & 50 + 50 folds; one cell differs from the null (Holm
+$q = 0.033$, worse than null); two cells equivalent at $\delta = 0.05$
+(TOST $P < 0.001$, $0.029$), none at $\delta = 0.02$ &
+Table~\ref{tab:six}; Fig.~C2a,b; S16; S18\\
+C5 & 355 and 370 distinct inputs from the 699 cohort receptors; twin
+rate $0.608$ and $0.583$ under name matching, $0.573$ and $0.465$ with
+76 receptors on exact rows; 563 and 551 in shared-vector groups;
+compound axis $0.226$ &
+Fig.~C2c; S8\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The compound-axis measurement is complete and is in the C5 panel, so
+the mapping above is fixed for cell C-2.
+
+\section*{\S6 \quad Methods notes carried forward}
+
+MolOR layer-two training used early stopping on a held-out split of
+each training fold. Epochs actually used ranged from \cl{32} to
+\cl{164} with a mean of \cl{66.2}. The upper end reflects continued
+improvement in the monitored criterion rather than late
+overfitting, since stopping was triggered by a patience of 30
+epochs without improvement.
+
+An equivalence assertion is embedded in the retraining script: the
+patched forward pass is compared against the authors' own forward
+pass on a fixed batch and training is refused if the maximum
+absolute difference exceeds a relative tolerance of $10^{-4}$. The
+measured difference was $0$ to machine precision. The patch changes
+the node-padding implementation only; the rectified-linear
+cross-attention of the original is preserved and was not replaced
+by a softmax.
+
+\section*{\S7 \quad Generative AI disclosure}
+
+A large language model assistant was used throughout this project
+for code authoring, statistical scripting, figure construction and
+drafting. All numerical results were computed by scripts that are
+deposited with the manuscript, and every number appearing in a
+figure was independently recomputed from the deposited result
+tables by a separate verification script. The authors take full
+responsibility for the content.
+
+\end{document}

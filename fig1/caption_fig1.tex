@@ -1,0 +1,26 @@
+\textbf{Fig. 1 $\vert$ The evaluation is held constant so that one factor at a
+time can be varied, and the baseline it is measured against is a strong one.}
+\textbf{a}, Design of the study. Everything on the left is identical in every
+comparison reported here: the cohort, the fold generator and its seeds, the
+baseline scores, the metrics, and the inferential procedure, whose variance
+form is the one analysis protocol v1.2 writes. Only the three factors on the right are varied, and only one at a
+time, so that a difference between two cells can be attributed to the factor
+separating them. Weight provenance is the subject of Fig.~3, the
+representation of Fig.~4, and the label definition runs through Figs.~2 to 5.
+\textbf{b}, The cohort is uneven in a way that matters for what a grouped
+split can achieve. Each curve gives the cumulative fraction of entities
+appearing in at most a given number of pairs, with the open marker at the
+median. Receptors are measured against a median of 48 odorants and odorants
+against a median of 10 receptors, and the odorant distribution has a long
+tail running from 1 to 609 pairs, which follows from panel screens that test
+few odorants against many receptors. Holding out receptors therefore removes
+a roughly even slice of the data, while the odorant axis is dominated by a
+few heavily screened compounds. \textbf{c}, What the null separates. For
+every test row the null score is shown on a scale normalised by its largest
+value, with the curves split by the measured outcome. Positives carry
+systematically higher null scores than negatives under both labels, with
+median 0.125 against 0.021 under \textsc{ec50\_off} and 0.162 against 0.028
+under \textsc{ec50\_on}, which is why the null reaches AUROC 0.795 and 0.838.
+That separation comes entirely from how often an odorant was measured
+positive elsewhere in the training fold, since no test receptor is ever seen
+in training and the receptor factor is constant.

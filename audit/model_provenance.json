@@ -1,0 +1,33 @@
+{
+  "_note": "Which published model each manuscript name refers to, which bibliography entry cites it, and the evidence for the correspondence. A bibliography entry can be valid and still be attached to the wrong model; no registry can detect that, so the correspondence is recorded here by hand and audit28 checks only that every bibkey below exists in refs.bib and is cited.",
+  "models": [
+    {
+      "name_in_manuscript": "PCM-RF",
+      "bibkey": "pcmrf",
+      "repository": "c2/OlfactoryReceptors",
+      "checkpoint": null,
+      "evidence": "Repository README: 'Machine learning prediction of olfactory receptor (OR) functions from the sequence alignment'. Matches the random forest over physicochemical scores at selected pocket positions described in Cong et al."
+    },
+    {
+      "name_in_manuscript": "MolOR",
+      "bibkey": "molor",
+      "repository": "c2/olfaction",
+      "checkpoint": "c2/ckpt/molor.pth",
+      "evidence": "The Cell Systems paper names its own model MolOR in its abstract. Our layer-one script bundle/02_run_molor.py defaults to --repo olfaction and --ckpt ckpt/molor.pth, and reads the architecture off that checkpoint as ESM-650M per-residue cross-attention against a 256-wide molecular GCN. Repository README is the same paper (bioRxiv 2024.09.16.613334, published as 10.1016/j.cels.2026.101711)."
+    },
+    {
+      "name_in_manuscript": "OdoriFy",
+      "bibkey": "odorify",
+      "repository": "c2/OdoriFy",
+      "checkpoint": null,
+      "evidence": "Repository README is the OdoriFy web server. Surveyed only, not evaluated: weights are released but the training pairs are not deposited, and the output is a two-class agonist call."
+    },
+    {
+      "name_in_manuscript": "Receptor2Odorant",
+      "bibkey": "r2o",
+      "repository": "c2/Receptor2Odorant",
+      "checkpoint": null,
+      "evidence": "Repository README states it is the implementation of the ICLR 2023 paper and carries that paper's bibtex with OpenReview id q9VherQJd8_. No trained weights are shipped, which is why no layer-one evaluation was possible. Distinct from MolOR despite the similar architecture family."
+    }
+  ]
+}

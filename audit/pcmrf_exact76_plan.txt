@@ -1,0 +1,9 @@
+Fixed before the run (2026-12-25 11:10 KST): main PCM-RF result stays the name-matched run. This refit (76 receptors moved to
+their exact alignment rows, per-fold mtry reused, same folds) is a sensitivity analysis. Reported: per-label dAUROC, dAP vs the
+null with the protocol variance form, Holm over the same family of four, TOST at 0.01/0.02/0.05, and the per-fold change from
+the main run. No other summary will be chosen after seeing the numbers.
+
+Fixed before the rerun (2026-12-25 14:45 KST): the main PCM-RF result is now the refit on the authors' descriptors
+(final/pcmrf_main_by_receptor.csv). The 76-row sensitivity refit is repeated on that compound block (bundle v3), same folds,
+per-fold mtry taken from the main run, same reported summaries as above. The earlier run on the RDKit block is kept as
+pcmrf_exact76_rdkit_by_receptor.csv and is not reported as the sensitivity analysis.

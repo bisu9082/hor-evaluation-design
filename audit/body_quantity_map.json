@@ -1,0 +1,271 @@
+{
+ "audit23/compound descriptors distinct": [
+  "ms/methods.tex",
+  "ms/results.tex"
+ ],
+ "audit23/compound descriptors shared": [
+  "fig4/caption_fig4.tex",
+  "ms/discussion.tex",
+  "ms/results.tex"
+ ],
+ "audit23/compound descriptors twin ec50_OFF": [
+  "ms/results.tex"
+ ],
+ "audit23/compound descriptors twin ec50_ON": [
+  "ms/results.tex"
+ ],
+ "audit23/compound seen ec50_OFF": [
+  "ms/methods.tex",
+  "ms/results.tex"
+ ],
+ "audit23/compound seen ec50_ON": [
+  "ms/methods.tex",
+  "ms/results.tex"
+ ],
+ "audit23/compound seen lowest fold": [
+  "ms/methods.tex"
+ ],
+ "audit23/degree null ec50_OFF": [
+  "ms/methods.tex"
+ ],
+ "audit23/degree null ec50_ON": [
+  "ms/methods.tex"
+ ],
+ "audit23/null AUROC ec50_OFF": [
+  "fig1/caption_fig1.tex",
+  "ms/methods.tex",
+  "ms/results.tex"
+ ],
+ "audit23/null AUROC ec50_ON": [
+  "fig1/caption_fig1.tex",
+  "ms/methods.tex",
+  "ms/results.tex"
+ ],
+ "audit23/pocket distinct": [
+  "fig4/caption_fig4.tex",
+  "ms/results.tex"
+ ],
+ "audit23/pocket shared": [
+  "fig4/caption_fig4.tex",
+  "ms/results.tex"
+ ],
+ "audit23/pocket twin ec50_OFF": [
+  "fig4/caption_fig4.tex",
+  "ms/results.tex"
+ ],
+ "audit23/pocket twin ec50_ON": [
+  "fig4/caption_fig4.tex",
+  "ms/results.tex"
+ ],
+ "audit23/receptor seen ec50_OFF": [
+  "ms/methods.tex",
+  "ms/results.tex"
+ ],
+ "audit23/receptor seen ec50_ON": [
+  "ms/methods.tex",
+  "ms/results.tex"
+ ],
+ "audit23/residue table distinct": [
+  "fig4/caption_fig4.tex",
+  "ms/methods.tex",
+  "ms/results.tex"
+ ],
+ "audit23/residue table shared": [
+  "fig4/caption_fig4.tex"
+ ],
+ "audit23/residue table twin ec50_OFF": [
+  "fig4/caption_fig4.tex",
+  "ms/results.tex"
+ ],
+ "audit23/residue table twin ec50_ON": [
+  "fig4/caption_fig4.tex",
+  "ms/results.tex"
+ ],
+ "audit24/anchoring rows exact": [
+  "fig4/caption_fig4.tex",
+  "ms/methods.tex",
+  "ms/results.tex"
+ ],
+ "audit24/main arm feature count": [
+  "ms/methods.tex"
+ ],
+ "audit24/poc60 P AUROC ec50_ON": [
+  "ms/results.tex"
+ ],
+ "audit24/poc60 columns": [
+  "fig4/caption_fig4.tex",
+  "ms/methods.tex"
+ ],
+ "audit24/poc60 distinct": [
+  "fig4/caption_fig4.tex",
+  "ms/results.tex"
+ ],
+ "audit24/poc60 folds": [
+  "fig1/caption_fig1.tex",
+  "fig2/caption_fig2.tex",
+  "fig3/caption_fig3.tex",
+  "fig4/caption_fig4.tex",
+  "fig5/caption_fig5.tex",
+  "ms/discussion.tex",
+  "ms/methods.tex",
+  "ms/results.tex"
+ ],
+ "audit24/poc60 folds up ec50_ON": [
+  "fig1/caption_fig1.tex",
+  "fig4/caption_fig4.tex",
+  "ms/results.tex",
+  "ms/table1.tex"
+ ],
+ "audit24/poc60 paired P ec50_ON": [
+  "ms/methods.tex"
+ ],
+ "audit24/poc60 positions present": [
+  "ms/methods.tex"
+ ],
+ "audit24/poc60 positions requested": [
+  "fig4/caption_fig4.tex",
+  "ms/methods.tex",
+  "ms/results.tex"
+ ],
+ "audit24/poc60 q AUROC ec50_OFF": [
+  "ms/table1.tex"
+ ],
+ "audit24/poc60 q AUROC ec50_ON": [
+  "ms/table1.tex"
+ ],
+ "audit24/poc60 shared": [
+  "fig4/caption_fig4.tex"
+ ],
+ "audit24/poc60 twin ec50_OFF": [
+  "fig4/caption_fig4.tex",
+  "ms/results.tex"
+ ],
+ "audit24/poc60 twin ec50_ON": [
+  "fig4/caption_fig4.tex",
+  "ms/results.tex"
+ ],
+ "audit24/receptors with changed pocket vector": [
+  "ms/table1.tex"
+ ],
+ "audit24/refit TOST ec50_ON 0.05": [
+  "ms/results.tex"
+ ],
+ "audit24/refit q AP ec50_ON": [
+  "ms/table1.tex"
+ ],
+ "audit24/refit q AUROC ec50_OFF": [
+  "ms/table1.tex"
+ ],
+ "audit24/refit q AUROC ec50_ON": [
+  "ms/table1.tex"
+ ],
+ "audit24/rows used": [
+  "fig4/caption_fig4.tex",
+  "ms/methods.tex",
+  "ms/results.tex"
+ ],
+ "audit24/shared pocket|name-matched": [
+  "fig4/caption_fig4.tex",
+  "ms/results.tex"
+ ],
+ "audit24/shared residue table|name-matched": [
+  "fig4/caption_fig4.tex"
+ ],
+ "audit24/tier name_exact": [
+  "ms/methods.tex"
+ ],
+ "audit24/tier none": [
+  "ms/discussion.tex",
+  "ms/methods.tex",
+  "ms/results.tex"
+ ],
+ "audit24/tier other_exact": [
+  "ms/methods.tex",
+  "ms/results.tex"
+ ],
+ "audit24/twin pocket|exact rows + own sequence y_off": [
+  "ms/discussion.tex",
+  "ms/results.tex"
+ ],
+ "audit24/twin pocket|exact rows + own sequence y_on": [
+  "ms/results.tex"
+ ],
+ "audit24/twin pocket|exact rows y_off": [
+  "ms/results.tex"
+ ],
+ "audit24/twin pocket|exact rows y_on": [
+  "ms/results.tex"
+ ],
+ "audit24/twin pocket|name-matched y_off": [
+  "fig4/caption_fig4.tex",
+  "ms/results.tex"
+ ],
+ "audit24/twin pocket|name-matched y_on": [
+  "fig4/caption_fig4.tex",
+  "ms/results.tex"
+ ],
+ "audit24/twin residue table|name-matched y_off": [
+  "fig4/caption_fig4.tex",
+  "ms/results.tex"
+ ],
+ "audit24/twin residue table|name-matched y_on": [
+  "fig4/caption_fig4.tex",
+  "ms/results.tex"
+ ],
+ "audit25/CI lower MolOR, refit here|ec50_ON|AUROC (0.116)": [
+  "ms/table1.tex"
+ ],
+ "audit25/CI lower PCM-RF, refit here|ec50_ON|AUROC (0.016)": [
+  "ms/results.tex",
+  "ms/table1.tex"
+ ],
+ "audit25/CI upper MolOR, refit here|ec50_ON|AUROC (0.004)": [
+  "ms/results.tex",
+  "ms/table1.tex"
+ ],
+ "audit25/CI upper PCM-RF, refit here|ec50_ON|AUROC (0.024)": [
+  "ms/table1.tex"
+ ],
+ "audit25/MolOR, published weights|ec50_ON|AUROC P (0.861)": [
+  "ms/results.tex",
+  "ms/table1.tex"
+ ],
+ "audit25/MolOR, refit here|ec50_OFF|AP Holm q (1.000)": [
+  "ms/table1.tex"
+ ],
+ "audit25/MolOR, refit here|ec50_OFF|AUROC P (0.712)": [
+  "ms/results.tex",
+  "ms/table1.tex"
+ ],
+ "audit25/MolOR, refit here|ec50_ON|AP Holm q (0.033)": [
+  "fig2/caption_fig2.tex",
+  "ms/results.tex",
+  "ms/table1.tex"
+ ],
+ "audit25/MolOR, refit here|ec50_ON|AUROC Holm q (0.112)": [
+  "ms/results.tex",
+  "ms/table1.tex"
+ ],
+ "audit25/MolOR, refit here|ec50_ON|AUROC P (0.037)": [
+  "ms/results.tex",
+  "ms/table1.tex"
+ ],
+ "audit25/PCM-RF, refit here|ec50_OFF|AP Holm q (0.736)": [
+  "ms/table1.tex"
+ ],
+ "audit25/PCM-RF, refit here|ec50_OFF|AUROC P (0.417)": [
+  "ms/results.tex",
+  "ms/table1.tex"
+ ],
+ "audit25/PCM-RF, refit here|ec50_ON|AUROC P (0.671)": [
+  "ms/results.tex",
+  "ms/table1.tex"
+ ],
+ "audit25/TOST MolOR, refit here|ec50_OFF d=0.05 (0.029)": [
+  "ms/results.tex"
+ ],
+ "audit25/TOST PCM-RF, refit here|ec50_ON d=0.02 (0.055)": [
+  "ms/methods.tex",
+  "ms/results.tex"
+ ]
+}

@@ -1,0 +1,22 @@
+\textbf{Fig. 5 $\vert$ What the conclusion rests on, and one thing it should
+not have to.}
+\textbf{a}, The corrected resampled $t$ statistic requires an assumed
+correlation $\rho$ between the training sets of overlapping folds, which is
+not estimable from the folds themselves. The protocol names no $\rho$; it
+writes the correction with the ratio $n_{\mathrm{test}}/n_{\mathrm{train}}$,
+which at $K = 5$ is what $\rho = 0.20$ gives, and that point is marked. The
+curves give $P$ against the null across the plausible range for all six
+cells, solid for \textsc{ec50\_off} and dashed for \textsc{ec50\_on}. Neither
+refitted arm is significantly better than the null at any $\rho \geq 0.01$;
+uncorrected ($\rho = 0$), PCM-RF under \textsc{ec50\_off} would reach
+$P = 0.036$. One cell is sensitive to it:
+MolOR refit under \textsc{ec50\_on} crosses $\alpha$ at $\rho = 0.225$, just
+above the protocol's point, so under that form it is significantly
+\textit{worse} than the null and under $\rho = 0.25$ it is not. Both readings point the same way,
+since a model falling below a receptor-blind baseline is not evidence that it
+has learned receptor chemistry. \textbf{b}, Each marker is the mean
+difference over the five folds of one seed, with the vertical rule at the
+mean over all 25. Seed-level agreement runs in both directions: PCM-RF under
+\textsc{ec50\_off} is above the null in five seeds out of five, which cuts
+against our own reading of that cell, and under \textsc{ec50\_on} in four
+out of five.

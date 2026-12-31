@@ -1,0 +1,23 @@
+{
+ "table": 217,
+ "assigned_conn_match": 216,
+ "stereo_exact_row_exists": 196,
+ "assigned_row_is_stereo_exact": 183,
+ "conn_only": 21,
+ "exact_exists_but_other_row_assigned": 13,
+ "cohort": 216,
+ "rows_used": 188,
+ "share_groups": 19,
+ "share_compounds": 47,
+ "largest": 3,
+ "sharers_by_kind": {
+  "same_connectivity": 47
+ },
+ "distinct_vectors": 188,
+ "vectors_spanning_two_rows": 0,
+ "authors_rows": 244,
+ "authors_distinct_full_vectors": 230,
+ "authors_distinct_connectivity": 224,
+ "pairs_from_sharers": 6441,
+ "pairs": 27231
+}

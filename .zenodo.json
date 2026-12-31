@@ -1,0 +1,25 @@
+{
+  "upload_type": "software",
+  "title": "Evaluation design as the determinant of reported performance in olfactory receptor activity prediction: data and verification code",
+  "description": "<p>Code, records and verification suite for the manuscript. It holds the data every reported number is computed from, the scripts that compute them, the figure sources, and an audit suite that recomputes each stated quantity from the record behind it and fails rather than reporting a mismatch.</p><p>The raw activity records are public in M2OR and are not redistributed here; <code>pcmrf/</code> carries only the two files from the PCM-RF repository that the pipeline reads. Folds reproduce on scikit-learn 1.5.2.</p><p>The manuscript and Supplementary Information sources are held back until publication, so the checks that compare a document with a record report as not run in this release.</p>",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "1.0.0",
+  "language": "eng",
+  "creators": [
+    {"name": "Yoo, Jin", "affiliation": "CBRN Defense Research Institute, Seoul, Republic of Korea", "orcid": "0000-0002-7738-8424"},
+    {"name": "Kim, Jeongyun", "affiliation": "School of Chemical and Biological Engineering, Seoul National University, Seoul, Republic of Korea", "orcid": "0009-0004-1377-8572"},
+    {"name": "Lee, Doo-Hee", "affiliation": "Department of Civil and Environmental Engineering, Korea Military Academy, Seoul, Republic of Korea", "orcid": "0000-0002-5116-2064"},
+    {"name": "Jang, Yoon Jeong", "affiliation": "CBRN Defense Research Institute, Seoul, Republic of Korea", "orcid": "0000-0002-5625-2528"},
+    {"name": "Kang, Ku", "affiliation": "CBRN Defense Research Institute, Seoul, Republic of Korea", "orcid": "0000-0001-8739-218X"}
+  ],
+  "keywords": [
+    "olfactory receptor",
+    "proteochemometric modelling",
+    "evaluation design",
+    "grouped cross-validation",
+    "baseline comparison",
+    "reproducibility",
+    "M2OR"
+  ]
+}

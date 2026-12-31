@@ -1,0 +1,12 @@
+\textbf{Supplementary Fig.~2 $|$ The fold generator is itself a dependency.}
+Both panels compare the same cohort, the same five seeds and the same code run
+under two releases of scikit-learn, so nothing varies except the library.
+\textbf{a}, The marginal null on each of the 50 folds under the two versions.
+The null depends only on the split and the labels, so a point off the diagonal
+is a fold whose composition changed. It moves by up to $0.068$ in AUROC, which
+is larger than five of the six differences in AUROC the study reports, and
+larger than all four of the refitted ones. \textbf{b}, The change in the size
+of each test fold, in pairs, ordered within each label. Every one of the 50
+folds receives a different test set, with sizes moving by up to 836 pairs.
+Neither partition is wrong. All analyses reported here are pinned to
+scikit-learn 1.5.2, which the analysis scripts enforce at start.

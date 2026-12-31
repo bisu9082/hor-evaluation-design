@@ -1,0 +1,26 @@
+\textbf{Supplementary Fig.~1 $|$ Receptor-to-row matching accounts for part of the
+repetition in the receptor representation and for none of the PCM-RF result.}
+The receptor features are read from the authors' alignment, and in the main
+analysis each cohort sequence takes the row carrying its gene name. That row
+fits the receptor's own sequence exactly for 486 of the 699 receptors; for 76
+a different row fits exactly; for 137 no row does.
+\textbf{a}, Fraction of test rows whose pocket vector also occurs in the
+training part of the same fold, at three levels of matching: by name, as in
+Fig.~4; with the 76 moved to their exact rows, which involves no inference;
+and with the 137 additionally read from their own sequence by anchoring it on
+the best-fitting row. Small points are folds and large markers their mean of
+25, filled for \textsc{ec50\_off} and open for \textsc{ec50\_on}. Anchoring was
+validated on the 76 receptors whose exact row is known: anchored on the wrong
+row it recovers 0.9962 of cells, so the third level carries an error of about
+0.4\% per column and the second is free of it.
+\textbf{b}, The same for the full residue table. The pocket encoding keeps
+most of its repetition under either correction, whereas the residue table
+loses about half.
+\textbf{c}, PCM-RF refitted with the 76 receptors on their exact rows, on the
+same folds and with each fold's originally selected \texttt{mtry}, against the
+main run. One point per fold; the dashed line is equality. Sixteen receptors
+and 818 of 27,231 pairs change their pocket vector. Differences from the null
+are $+0.0168$ and $+0.0043$ in AUROC under the two labels ($P = 0.413$ and
+$0.669$), against $+0.0167$ and $+0.0041$ in the main run, and no cell changes
+its verdict. The status of this refit as a sensitivity analysis was fixed
+before it was run. All three panels were made after the main analyses.

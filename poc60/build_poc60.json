@@ -1,0 +1,15 @@
+{
+ "n_positions_requested": 60,
+ "n_positions_present": 53,
+ "n_columns": 120,
+ "poc27_columns": 65,
+ "missing_positions": [
+  3.25,
+  3.28,
+  4.53,
+  5.35,
+  5.36,
+  5.42,
+  7.35
+ ]
+}

@@ -1,0 +1,1 @@
+nice /home/claude/rf152/bin/python pcmrf_rederived.py --bundle /home/claude/rebuild/pcmrf_bundle_v3.npz --ref /home/claude/final/pcmrf_main_by_receptor.csv --out /home/claude/audit/pcmrf_exact76_by_receptor.csv --limit 6
