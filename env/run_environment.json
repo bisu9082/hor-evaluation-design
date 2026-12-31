@@ -1,0 +1,24 @@
+{
+  "_what": "The runtime the MolOR arm was executed under. The manuscript's Methods and the Reporting Summary state these values; this file is the record they are checked against.",
+  "_basis": "The harness printed the runtime at run time and those logs were not retained, so the values here are read back from the artefacts that built the environment, not from a run log. Three independent artefacts agree: the wheel assembled on the machine carries the distribution name torch-2.1.2+cu121.dist-info in its archive directory; 20_gpu_env.sh names the file torch-2.1.2+cu121-cp310-cp310-linux_x86_64.whl and the download address it came from; and the CPU path in c2s1_10_install_rest.sh pins torch==2.1.2, the same version in a different build. The cp310 tag in the wheel name fixes the interpreter at 3.10.",
+  "pytorch": {
+    "version": "2.1.2+cu121",
+    "version_major_minor": 2.1,
+    "build": "cu121"
+  },
+  "cuda": {
+    "version": "12.1",
+    "version_major_minor": 12.1
+  },
+  "python": {
+    "wheel_tag": "cp310",
+    "version": "3.10",
+    "_note": "written as a string only: 3.10 as a number would read as 3.1"
+  },
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 3090",
+    "model_number": 3090,
+    "count": 1
+  },
+  "precision": "fp32 throughout, no reduced-precision modes enabled"
+}

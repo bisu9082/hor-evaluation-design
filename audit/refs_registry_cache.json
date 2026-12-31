@@ -2,7 +2,7 @@
  "arxiv:1201.0490": {
   "container": "arXiv",
   "family": "",
-  "fetched": "2026-12-31T13:17:02Z",
+  "fetched": "2026-12-31T13:54:21Z",
   "ok": true,
   "page": null,
   "registry": "arxiv",
@@ -13,7 +13,7 @@
  "arxiv:1704.01212": {
   "container": "arXiv",
   "family": "",
-  "fetched": "2026-12-31T13:17:34Z",
+  "fetched": "2026-12-31T13:54:36Z",
   "ok": true,
   "page": null,
   "registry": "arxiv",
@@ -24,7 +24,7 @@
  "arxiv:1910.10685": {
   "container": "arXiv",
   "family": "",
-  "fetched": "2026-12-31T13:18:26Z",
+  "fetched": "2026-12-31T13:55:33Z",
   "ok": true,
   "page": null,
   "registry": "arxiv",
@@ -35,7 +35,7 @@
  "doi:10.1002/9783527628766": {
   "container": "Methods and Principles in Medicinal Chemistry",
   "family": "Todeschini",
-  "fetched": "2026-12-31T13:18:03Z",
+  "fetched": "2026-12-31T13:55:13Z",
   "ok": true,
   "page": null,
   "registry": "crossref",
@@ -50,7 +50,7 @@
  "doi:10.1002/ffj.3249": {
   "container": "Flavour and Fragrance Journal",
   "family": "de March",
-  "fetched": "2026-12-31T13:18:27Z",
+  "fetched": "2026-12-31T13:55:34Z",
   "ok": true,
   "page": "342-361",
   "registry": "crossref",
@@ -64,7 +64,7 @@
  "doi:10.1007/BF01068419": {
   "container": "Journal of Pharmacokinetics and Biopharmaceutics",
   "family": "Schuirmann",
-  "fetched": "2026-12-31T13:17:09Z",
+  "fetched": "2026-12-31T13:54:25Z",
   "ok": true,
   "page": "657-680",
   "registry": "crossref",
@@ -78,7 +78,7 @@
  "doi:10.1016/0092-8674(91)90418-X": {
   "container": "Cell",
   "family": "Buck",
-  "fetched": "2026-12-31T13:17:22Z",
+  "fetched": "2026-12-31T13:54:30Z",
   "ok": true,
   "page": "175-187",
   "registry": "crossref",
@@ -92,7 +92,7 @@
  "doi:10.1016/S0092-8674(00)80581-4": {
   "container": "Cell",
   "family": "Malnic",
-  "fetched": "2026-12-31T13:17:27Z",
+  "fetched": "2026-12-31T13:54:31Z",
   "ok": true,
   "page": "713-723",
   "registry": "crossref",
@@ -106,7 +106,7 @@
  "doi:10.1016/S0092-8674(94)90562-2": {
   "container": "Cell",
   "family": "Chess",
-  "fetched": "2026-12-31T13:18:13Z",
+  "fetched": "2026-12-31T13:55:21Z",
   "ok": true,
   "page": "823-834",
   "registry": "crossref",
@@ -120,7 +120,7 @@
  "doi:10.1016/S0304-4165(00)00187-2": {
   "container": "Biochimica et Biophysica Acta (BBA) - General Subjects",
   "family": "Lapinsh",
-  "fetched": "2026-12-31T13:17:50Z",
+  "fetched": "2026-12-31T13:55:04Z",
   "ok": true,
   "page": "180-190",
   "registry": "crossref",
@@ -134,7 +134,7 @@
  "doi:10.1016/S1043-9471(05)80049-7": {
   "container": "Methods in Neurosciences",
   "family": "Ballesteros",
-  "fetched": "2026-12-31T13:17:10Z",
+  "fetched": "2026-12-31T13:54:26Z",
   "ok": true,
   "page": "366-428",
   "registry": "crossref",
@@ -148,7 +148,7 @@
  "doi:10.1016/j.cell.2004.11.021": {
   "container": "Cell",
   "family": "Saito",
-  "fetched": "2026-12-31T13:17:33Z",
+  "fetched": "2026-12-31T13:54:34Z",
   "ok": true,
   "page": "679-691",
   "registry": "crossref",
@@ -162,7 +162,7 @@
  "doi:10.1016/j.cels.2026.101711": {
   "container": "Cell Systems",
   "family": "Chithrananda",
-  "fetched": "2026-12-31T13:16:53Z",
+  "fetched": "2026-12-31T13:54:12Z",
   "ok": true,
   "page": "101711",
   "registry": "crossref",
@@ -176,7 +176,7 @@
  "doi:10.1016/j.isci.2020.101361": {
   "container": "iScience",
   "family": "Kowalewski",
-  "fetched": "2026-12-31T13:18:25Z",
+  "fetched": "2026-12-31T13:55:32Z",
   "ok": true,
   "page": "101361",
   "registry": "crossref",
@@ -190,7 +190,7 @@
  "doi:10.1016/j.jbc.2021.100956": {
   "container": "Journal of Biological Chemistry",
   "family": "Gupta",
-  "fetched": "2026-12-31T13:17:48Z",
+  "fetched": "2026-12-31T13:54:58Z",
   "ok": true,
   "page": "100956",
   "registry": "crossref",
@@ -204,7 +204,7 @@
  "doi:10.1016/j.patter.2023.100804": {
   "container": "Patterns",
   "family": "Kapoor",
-  "fetched": "2026-12-31T13:17:36Z",
+  "fetched": "2026-12-31T13:54:37Z",
   "ok": true,
   "page": "100804",
   "registry": "crossref",
@@ -218,7 +218,7 @@
  "doi:10.1021/acs.jcim.6c02473": {
   "container": "Journal of Chemical Information\nand Modeling",
   "family": "Kim",
-  "fetched": "2026-12-31T13:17:46Z",
+  "fetched": "2026-12-31T13:54:56Z",
   "ok": true,
   "page": "13570-13585",
   "registry": "crossref",
@@ -232,7 +232,7 @@
  "doi:10.1021/acs.jcim.7b00403": {
   "container": "Journal of Chemical Information and Modeling",
   "family": "Wallach",
-  "fetched": "2026-12-31T13:17:40Z",
+  "fetched": "2026-12-31T13:54:47Z",
   "ok": true,
   "page": "916-932",
   "registry": "crossref",
@@ -246,7 +246,7 @@
  "doi:10.1021/acs.jcim.8b00712": {
   "container": "Journal of Chemical Information and Modeling",
   "family": "Sieg",
-  "fetched": "2026-12-31T13:17:41Z",
+  "fetched": "2026-12-31T13:54:49Z",
   "ok": true,
   "page": "947-961",
   "registry": "crossref",
@@ -260,7 +260,7 @@
  "doi:10.1021/acs.jmedchem.2c00487": {
   "container": "Journal of Medicinal Chemistry",
   "family": "Volkov",
-  "fetched": "2026-12-31T13:18:28Z",
+  "fetched": "2026-12-31T13:55:35Z",
   "ok": true,
   "page": "7946-7958",
   "registry": "crossref",
@@ -274,7 +274,7 @@
  "doi:10.1021/acscentsci.1c01495": {
   "container": "ACS Central Science",
   "family": "Cong",
-  "fetched": "2026-12-31T13:16:54Z",
+  "fetched": "2026-12-31T13:54:13Z",
   "ok": true,
   "page": "379-387",
   "registry": "crossref",
@@ -288,7 +288,7 @@
  "doi:10.1021/acschembio.8b00881": {
   "container": "ACS Chemical Biology",
   "family": "Chuang",
-  "fetched": "2026-12-31T13:17:42Z",
+  "fetched": "2026-12-31T13:54:50Z",
   "ok": true,
   "page": "2819-2821",
   "registry": "crossref",
@@ -302,7 +302,7 @@
  "doi:10.1021/ci034160g": {
   "container": "Journal of Chemical Information and Computer Sciences",
   "family": "Svetnik",
-  "fetched": "2026-12-31T13:17:59Z",
+  "fetched": "2026-12-31T13:55:10Z",
   "ok": true,
   "page": "1947-1958",
   "registry": "crossref",
@@ -316,7 +316,7 @@
  "doi:10.1021/cr050049t": {
   "container": "Chemical Reviews",
   "family": "Bentley",
-  "fetched": "2026-12-31T13:18:00Z",
+  "fetched": "2026-12-31T13:55:11Z",
   "ok": true,
   "page": "4099-4112",
   "registry": "crossref",
@@ -330,7 +330,7 @@
  "doi:10.1021/jf60176a035": {
   "container": "Journal of Agricultural and Food Chemistry",
   "family": "Leitereg",
-  "fetched": "2026-12-31T13:18:02Z",
+  "fetched": "2026-12-31T13:55:12Z",
   "ok": true,
   "page": "785-787",
   "registry": "crossref",
@@ -345,7 +345,7 @@
  "doi:10.1021/jm9700575": {
   "container": "Journal of Medicinal Chemistry",
   "family": "Sandberg",
-  "fetched": "2026-12-31T13:17:57Z",
+  "fetched": "2026-12-31T13:55:07Z",
   "ok": true,
   "page": "2481-2491",
   "registry": "crossref",
@@ -359,7 +359,7 @@
  "doi:10.1023/A:1010933404324": {
   "container": "Machine Learning",
   "family": "Breiman",
-  "fetched": "2026-12-31T13:17:00Z",
+  "fetched": "2026-12-31T13:54:20Z",
   "ok": true,
   "page": "5-32",
   "registry": "crossref",
@@ -373,7 +373,7 @@
  "doi:10.1023/A:1024068626366": {
   "container": "Machine Learning",
   "family": "Nadeau",
-  "fetched": "2026-12-31T13:16:55Z",
+  "fetched": "2026-12-31T13:54:14Z",
   "ok": true,
   "page": "239-281",
   "registry": "crossref",
@@ -387,7 +387,7 @@
  "doi:10.1038/nn.3598": {
   "container": "Nature Neuroscience",
   "family": "Mainland",
-  "fetched": "2026-12-31T13:18:19Z",
+  "fetched": "2026-12-31T13:55:23Z",
   "ok": true,
   "page": "114-120",
   "registry": "crossref",
@@ -402,7 +402,7 @@
  "doi:10.1038/s41467-026-72903-w": {
   "container": "Nature Communications",
   "family": "Bernett",
-  "fetched": "2026-12-31T13:16:45Z",
+  "fetched": "2026-12-31T13:54:04Z",
   "ok": true,
   "page": null,
   "registry": "crossref",
@@ -416,7 +416,7 @@
  "doi:10.1038/s41538-026-00906-4": {
   "container": "npj Science of Food",
   "family": "Burns",
-  "fetched": "2026-12-31T13:16:49Z",
+  "fetched": "2026-12-31T13:54:09Z",
   "ok": true,
   "page": null,
   "registry": "crossref",
@@ -430,7 +430,7 @@
  "doi:10.1038/s41538-026-01233-4": {
   "container": "npj Science of Food",
   "family": "Zimmermann",
-  "fetched": "2026-12-31T13:16:50Z",
+  "fetched": "2026-12-31T13:54:10Z",
   "ok": true,
   "page": null,
   "registry": "crossref",
@@ -444,7 +444,7 @@
  "doi:10.1038/s41576-021-00434-9": {
   "container": "Nature Reviews Genetics",
   "family": "Whalen",
-  "fetched": "2026-12-31T13:17:39Z",
+  "fetched": "2026-12-31T13:54:43Z",
   "ok": true,
   "page": "169-181",
   "registry": "crossref",
@@ -459,7 +459,7 @@
  "doi:10.1038/s41586-023-05798-y": {
   "container": "Nature",
   "family": "Billesb\u00f8lle",
-  "fetched": "2026-12-31T13:18:20Z",
+  "fetched": "2026-12-31T13:55:24Z",
   "ok": true,
   "page": "742-749",
   "registry": "crossref",
@@ -473,7 +473,7 @@
  "doi:10.1038/s41592-021-01205-4": {
   "container": "Nature Methods",
   "family": "Walsh",
-  "fetched": "2026-12-31T13:17:38Z",
+  "fetched": "2026-12-31T13:54:42Z",
   "ok": true,
   "page": "1122-1127",
   "registry": "crossref",
@@ -487,7 +487,7 @@
  "doi:10.1038/s41592-021-01256-7": {
   "container": "Nature Methods",
   "family": "Heil",
-  "fetched": "2026-12-31T13:17:44Z",
+  "fetched": "2026-12-31T13:54:51Z",
   "ok": true,
   "page": "1132-1135",
   "registry": "crossref",
@@ -501,7 +501,7 @@
  "doi:10.1039/C0MD00165A": {
   "container": "MedChemComm",
   "family": "van Westen",
-  "fetched": "2026-12-31T13:17:55Z",
+  "fetched": "2026-12-31T13:55:05Z",
   "ok": true,
   "page": "16-30",
   "registry": "crossref",
@@ -515,7 +515,7 @@
  "doi:10.1085/jgp.201311151": {
   "container": "Journal of General Physiology",
   "family": "Peterlin",
-  "fetched": "2026-12-31T13:17:32Z",
+  "fetched": "2026-12-31T13:54:33Z",
   "ok": true,
   "page": "527-542",
   "registry": "crossref",
@@ -529,7 +529,7 @@
  "doi:10.1093/bioinformatics/btn409": {
   "container": "Bioinformatics",
   "family": "Jacob",
-  "fetched": "2026-12-31T13:17:58Z",
+  "fetched": "2026-12-31T13:55:08Z",
   "ok": true,
   "page": "2149-2156",
   "registry": "crossref",
@@ -543,7 +543,7 @@
  "doi:10.1093/chemse/bjae037": {
   "container": "Chemical Senses",
   "family": "Lalis",
-  "fetched": "2026-12-31T13:16:59Z",
+  "fetched": "2026-12-31T13:54:16Z",
   "ok": true,
   "page": null,
   "registry": "crossref",
@@ -557,7 +557,7 @@
  "doi:10.1093/nar/gkab763": {
   "container": "Nucleic Acids Research",
   "family": "Sharma",
-  "fetched": "2026-12-31T13:18:12Z",
+  "fetched": "2026-12-31T13:55:19Z",
   "ok": true,
   "page": "D678-D686",
   "registry": "crossref",
@@ -572,7 +572,7 @@
  "doi:10.1093/nar/gkad886": {
   "container": "Nucleic Acids Research",
   "family": "Lalis",
-  "fetched": "2026-12-31T13:16:52Z",
+  "fetched": "2026-12-31T13:54:11Z",
   "ok": true,
   "page": "D1370-D1379",
   "registry": "crossref",
@@ -587,7 +587,7 @@
  "doi:10.1101/gr.171001": {
   "container": "Genome Research",
   "family": "Glusman",
-  "fetched": "2026-12-31T13:17:28Z",
+  "fetched": "2026-12-31T13:54:32Z",
   "ok": true,
   "page": "685-702",
   "registry": "crossref",
@@ -615,7 +615,7 @@
  "doi:10.1111/ecog.02881": {
   "container": "Ecography",
   "family": "Roberts",
-  "fetched": "2026-12-31T13:17:37Z",
+  "fetched": "2026-12-31T13:54:41Z",
   "ok": true,
   "page": "913-929",
   "registry": "crossref",
@@ -629,7 +629,7 @@
  "doi:10.1126/science.185.4154.862": {
   "container": "Science",
   "family": "Grantham",
-  "fetched": "2026-12-31T13:17:04Z",
+  "fetched": "2026-12-31T13:54:24Z",
   "ok": true,
   "page": "862-864",
   "registry": "crossref",
@@ -643,7 +643,7 @@
  "doi:10.1126/science.aal2014": {
   "container": "Science",
   "family": "Keller",
-  "fetched": "2026-12-31T13:18:23Z",
+  "fetched": "2026-12-31T13:55:27Z",
   "ok": true,
   "page": "820-826",
   "registry": "crossref",
@@ -657,7 +657,7 @@
  "doi:10.1126/science.ade2574": {
   "container": "Science",
   "family": "Lin",
-  "fetched": "2026-12-31T13:17:49Z",
+  "fetched": "2026-12-31T13:55:00Z",
   "ok": true,
   "page": "1123-1130",
   "registry": "crossref",
@@ -671,7 +671,7 @@
  "doi:10.1126/science.ade4401": {
   "container": "Science",
   "family": "Lee",
-  "fetched": "2026-12-31T13:18:22Z",
+  "fetched": "2026-12-31T13:55:26Z",
   "ok": true,
   "page": "999-1006",
   "registry": "crossref",
@@ -685,7 +685,7 @@
  "doi:10.1126/scisignal.2000016": {
   "container": "Science Signaling",
   "family": "Saito",
-  "fetched": "2026-12-31T13:18:21Z",
+  "fetched": "2026-12-31T13:55:25Z",
   "ok": true,
   "page": null,
   "registry": "crossref",
@@ -699,7 +699,7 @@
  "doi:10.1145/3287560.3287596": {
   "container": "Proceedings of the Conference on Fairness, Accountability, and Transparency",
   "family": "Mitchell",
-  "fetched": "2026-12-31T13:18:08Z",
+  "fetched": "2026-12-31T13:55:18Z",
   "ok": true,
   "page": "220-229",
   "registry": "crossref",
@@ -713,7 +713,7 @@
  "doi:10.1145/3298689.3347058": {
   "container": "Proceedings of the 13th ACM Conference on Recommender Systems",
   "family": "Ferrari Dacrema",
-  "fetched": "2026-12-31T13:18:30Z",
+  "fetched": "2026-12-31T13:55:38Z",
   "ok": true,
   "page": "101-109",
   "registry": "crossref",
@@ -727,7 +727,7 @@
  "doi:10.1186/1758-2946-5-41": {
   "container": "Journal of Cheminformatics",
   "family": "van Westen",
-  "fetched": "2026-12-31T13:17:56Z",
+  "fetched": "2026-12-31T13:55:06Z",
   "ok": true,
   "page": null,
   "registry": "crossref",
@@ -741,7 +741,7 @@
  "doi:10.1186/s12864-016-2960-3": {
   "container": "BMC Genomics",
   "family": "Olender",
-  "fetched": "2026-12-31T13:18:15Z",
+  "fetched": "2026-12-31T13:55:22Z",
   "ok": true,
   "page": null,
   "registry": "crossref",
@@ -755,7 +755,7 @@
  "doi:10.1186/s13321-020-00479-8": {
   "container": "Journal of Cheminformatics",
   "family": "Jiang",
-  "fetched": "2026-12-31T13:18:29Z",
+  "fetched": "2026-12-31T13:55:36Z",
   "ok": true,
   "page": null,
   "registry": "crossref",
@@ -769,7 +769,7 @@
  "doi:10.1371/journal.pone.0061007": {
   "container": "PLoS ONE",
   "family": "Kalliokoski",
-  "fetched": "2026-12-31T13:17:45Z",
+  "fetched": "2026-12-31T13:54:52Z",
   "ok": true,
   "page": "e61007",
   "registry": "crossref",
@@ -783,7 +783,7 @@
  "doi:10.1371/journal.pone.0118432": {
   "container": "PLOS ONE",
   "family": "Saito",
-  "fetched": "2026-12-31T13:17:20Z",
+  "fetched": "2026-12-31T13:54:27Z",
   "ok": true,
   "page": "e0118432",
   "registry": "crossref",
@@ -797,7 +797,7 @@
  "doi:10.3390/molecules17054791": {
   "container": "Molecules",
   "family": "Sahigara",
-  "fetched": "2026-12-31T13:18:07Z",
+  "fetched": "2026-12-31T13:55:14Z",
   "ok": true,
   "page": "4791-4810",
   "registry": "crossref",
@@ -811,7 +811,7 @@
  "doi:10.5281/zenodo.591637": {
   "container": "Zenodo",
   "family": "Greg Landrum",
-  "fetched": "2026-12-31T13:17:03Z",
+  "fetched": "2026-12-31T13:54:22Z",
   "ok": true,
   "page": null,
   "registry": "datacite",
@@ -820,13 +820,13 @@
   "year": 2026
  },
  "jstor:4615733": {
-  "fetched": "2026-12-31T13:17:21Z",
+  "fetched": "2026-12-31T13:54:29Z",
   "ok": true,
   "registry": "jstor",
   "resolved": true
  },
  "openreview:q9VherQJd8_": {
-  "fetched": "2026-12-31T13:17:47Z",
+  "fetched": "2026-12-31T13:54:57Z",
   "ok": true,
   "registry": "openreview",
   "resolved": true

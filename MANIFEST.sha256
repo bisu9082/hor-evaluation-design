@@ -11,7 +11,7 @@
 44ae969a826410405fce93b0073541184175acf8ff3f0450e7c9b9e0f77f9d1c          4254  audit/audit24.py
 8be07fed25723c3e40e5c9bb68545a9de3e4ba0d7879429c528aad1c74dbf4ba          2612  audit/audit25.py
 b9a9fc1b69fdee43e856f3cd56f7d233e6693c26dd904f891a3b469f3ba75c88         15580  audit/audit26.py
-10228005f158ef45e0820df138441f6e2ee9e7e65c5c7d58082700a02e5aab06          4336  audit/audit27.py
+ca9d0fc3bfd07bc74118d653e87d890a287d275bb44ad20470b39796b4e76837          4719  audit/audit27.py
 132c68b87fcf92cd5fc21e87e915e7d66b1faa568a13315b8a1b317d5b77a46f         13056  audit/audit28.py
 dc6d42df354a7ecc2cb9ffa9ff326d333f2a18ac6896c5195a29d716a0b12311          2858  audit/audit29.py
 fec234b7f68e4c22fb3a36f2b7df53400f6d2995494ead0a1fb7d42c5900a15e          4416  audit/audit30.py
@@ -21,7 +21,7 @@ fec234b7f68e4c22fb3a36f2b7df53400f6d2995494ead0a1fb7d42c5900a15e          4416  
 2fb259c66c1be3f85f70de5bd3a2f15c3c96afdac488b7dc8c7bbfd03f549ac4          6002  audit/body_quantity_map.json
 6a08836a4d51e67058c9a0ac8fdf2363f60df03ec1b0a41261e26630d2646181           615  audit/body_record_baseline.json
 af6f1796b41bc626b21b5301c82b41ef2e162ef7b747631a528cf4a1dfe803fe          4166  audit/body_record_scan.py
-4435641dbe64f2c710d501c51a59c2f5935cfb3b4680c1e42e97ff497c1ebbce          1063  audit/body_values_without_record.json
+ba499652c70142d41053aab8991fc436f5e00ef63d2c53a8203c7598a7b9bffe          1063  audit/body_values_without_record.json
 657273f8ec9857462d8eefe593ce1a6781aa949c481cfe724927567421161395          1737  audit/build_poc27_record.py
 1ac7e7e6b822bdc49c8fdb90e10bfd20065d4134c13f82998f14801c1f1cbfd8           270  audit/build_rederived.json
 5126c61ed1c8188cb37f9851467123b95fa5bdaa724d4f06db9f14b94eafdc80          2051  audit/build_rederived.py
@@ -74,7 +74,7 @@ cf2a3d48901702c74deb884e444c135bcf31ccc708a1f994ad2be2ba04d8189d          4457  
 971099c74d0990999f09315e06bd796348953e37eb6d196c2bdc347126fd64e1           152  audit/rederived_bounds.json
 1cbd9b5b4583fdb8f139938181f70716eb74862743a74b41106bf8c2049ee30f           827  audit/rederived_flagged.npy
 ca7ff82d6be8dd359df038cfac941ca3e512b36d23ffee0d3d223a1c956097e0           576  audit/refs_manual.json
-01b47ddeead681d7a03f03e96cff5404a17afb37b21693bae8a3e7dab728a4da         21041  audit/refs_registry_cache.json
+6912d179d0e78d48d8d2799e738051482303714f3fe7977b37bff7636a96755b         21041  audit/refs_registry_cache.json
 39e9269dc1693cfc3cc390c22aa33ec92c0283f0c30b1dacb9abfacb1447c352       2225744  audit/residue398_rebuilt.npy
 7f22fddb887429a3b5edfcec3387d4584698bde9766e1468c7330e5cb07455df         30558  audit/row_match_check.csv
 e906f05e520fd41494be39e273eaff2f2514953feaa7f0bc6d8aad39d55caa1d            68  audit/row_match_check.json
@@ -86,13 +86,18 @@ ef6e04220e2b179a7b4939283a46e16943e26b22123d791a67d23aeb0577faa7       3784976  
 5a1f0f3f6c244e30b80599a3416a47bde0f85a751caa3e66acfd40ce787d2ebe          2560  audit/twin_rederived.py
 d1ff16cdd93f0acde751df331944c9f65eed221648cd0e9f96fde284caf9c86c      15335928  bundle/c2_pairs_ec50_OFF.csv
 dd353e77870f27481b80e5e67478c3ef1fba482e8e3a9487cb3402ece187e3da      15335928  bundle/c2_pairs_ec50_ON.csv
+13cf2ed843c581c9f725550ca0be46397c29646a97d9f37d01dec1bd0d93dcb2          1296  env/run_environment.json
 6b02f3de116eac1d9e965e44e66a0ecd7d80819d45b5c6a30366e2865b459256          1961  fig1/caption_fig1.tex
 1b20ad33f9c7558adde4a840ba6c43d74e706d9ac4e35e2a459c899f0fc05032          4977  fig1/fig1.py
 2a85057800ea97ce1ca52d2eec7ca5927f8ee94d675a171547231c440811f954       2086688  fig1/fig1_data.json
 05db0ce356aacebec42b60749e6b9adfad164a0150f238fa99babc427a2e1977          2470  fig1/prep1.py
 91fbf9bccd4ebefb7e74213573c09d9f41f8fab432d33fa1011aa06d4a1b08c5          2028  fig2/caption_fig2.tex
+4d78b5425176b7885a1ad22239677efc34a2bdf5621384db25e8148d3976739a         42055  fig2/fig2.pdf
+dfa254e874c3974991145930feae76c310bce1745572ec12eadf86b2c403ff28        362321  fig2/fig2.png
 e7c0e97036141f9f973ba83b12a7055e8aa4be37be2dbc6f5bc340990344a515         10526  fig2/fig2.py
 31de74a2877904c119d18f16f8e62d9091a6dbb6b3a164058b4aaae89d4728af          2087  fig3/caption_fig3.tex
+4d67d1fd9199cff9ce4e04797b58dd68460071f6becb655bdef7cb23645d82c3         32912  fig3/fig3.pdf
+ae1b4c99b8702c3099719a61dce8d2d6319e838681c943d67d3af9a9bfdfe9bc        231509  fig3/fig3.png
 b8847ebcc24767421f9deb325d770b8063d25e0a4f137ab4a91c0d37b4a7fc2b          7236  fig3/fig3.py
 af34323cc9c5aaa7c468e850959d35d89f76a9b77bd5f6ac14f62da2925a530c          2140  fig4/caption_fig4.tex
 b2d1f6e1447277cad570394ea9f9fb4a4fc8a244d22874294a7e495e7946cb4a          2104  fig4/caption_fig4.tex.bak

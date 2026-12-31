@@ -17,9 +17,15 @@ DOCS=[_R+'/proto25/claims_v25.tex',_R+'/si/si.tex',_R+'/figS1/caption_figS1.tex'
 # are deliberately excluded: a small integer occurs in almost any table by chance, and a coincidental
 # match is not a source. A number that no record carries belongs in body_allowlist.json with a reason.
 DATA=sum([glob.glob(p) for p in (_R+'/stat25/*.json',_R+'/audit/*.json',
-          _R+'/fig*/*_data.json',_R+'/poc60/*.json')],[])
+          _R+'/fig*/*_data.json',_R+'/poc60/*.json',
+          _R+'/env/*.json')],[])
 
 def strip(t):
+    # \url holds an address, not a quantity of the study. The numbers inside one
+    # (a DOI, a postcode, a year in a path) have no record to be traced to and are
+    # not claims the paper makes, so they are removed before the literals are read.
+    # Reference identifiers are audit28's subject, not this audit's.
+    t=re.sub(r'\\url\{[^}]*\}',' ',t)
     t=re.sub(r'\\(cite|ref|label)\{[^}]*\}',' ',t)
     return t.replace('{,}','').replace(',','')
 def canon(x): return '%.10g'%abs(float(x))
